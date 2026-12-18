@@ -1,0 +1,94 @@
+# jieba 自定义词典（每行一个词，可选词频与词性）
+# 作用：让 BM25 正确切出「TCP三次握手」「SNMP Agent」「pgvector」这类中英混排专词，
+# 否则 PostgreSQL tsvector 会把整句当做一个词条，中文 BM25 直接失效（坑 #1）。
+#
+# 加载方式：jieba.load_userdict(path)
+
+# ---- AI / Agent ----
+Agent
+Multi-Agent
+Function Calling
+工具调用
+上下文压缩
+会话检索
+Prompt 注入
+Prompt Injection
+提示注入
+向量召回
+混合检索
+父子分块
+语义路由
+RAG
+GraphRAG
+LightRAG
+RAGAS
+Langfuse
+pgvector
+BM25
+RRF
+nDCG
+MRR
+Recall@5
+Faithfulness
+幻觉率
+拒答率
+reranker
+重排
+Embedding
+向量化
+Dify
+LangChain
+LlamaIndex
+MinerU
+vLLM
+推理引擎
+
+# ---- 网络工程 ----
+TCP三次握手
+TCP三次握手过程
+SYN-RECEIVED
+四次挥手
+TIME-WAIT
+拥塞控制
+慢启动
+指数退避
+TCP重传
+UDP
+QUIC
+SNMP Agent
+SNMP Manager
+MIB
+OID
+GetRequest
+GetResponse
+Trap
+团体名
+USM
+BGP
+OSPF
+NAT
+DHCP
+DNS 递归解析
+ACL
+VLAN
+
+# ---- 软件工程 ----
+设计模式
+代理模式
+观察者模式
+工厂模式
+依赖注入
+幂等
+熔断
+降级
+灰度发布
+限流
+令牌桶
+漏桶
+CI/CD
+流水线
+单元测试
+集成测试
+契约测试
+回归测试
+代码审查

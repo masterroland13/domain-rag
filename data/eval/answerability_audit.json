@@ -1,0 +1,4474 @@
+{
+  "total": 195,
+  "grounded": 141,
+  "weak": 37,
+  "none": 17,
+  "by_category": {
+    "homonym": {
+      "grounded": 37,
+      "total": 40,
+      "none": 3,
+      "weak": 0
+    },
+    "multi_hop": {
+      "grounded": 33,
+      "total": 47,
+      "weak": 6,
+      "none": 8
+    },
+    "single_hop": {
+      "grounded": 64,
+      "total": 70,
+      "none": 5,
+      "weak": 1
+    },
+    "unanswerable": {
+      "weak": 29,
+      "total": 29,
+      "grounded": 0,
+      "none": 0
+    },
+    "version_conflict": {
+      "weak": 1,
+      "total": 9,
+      "none": 1,
+      "grounded": 7
+    }
+  },
+  "items": [
+    {
+      "qid": "Q-HOM-AGENT-ai",
+      "category": "homonym",
+      "question": "What is the process to connect an external agent in Dify?",
+      "gold_docs": [
+        "dify-docs__en__self-host__use-dify__build__new-agent__external-agents",
+        "dify-docs__en__cloud__use-dify__build__new-agent__overview",
+        "dify-docs__en__self-host__use-dify__monitor__analysis",
+        "dify-docs__en__self-host__use-dify__build__new-agent__overview",
+        "autogen-docs__docs__design__03-agent-worker-protocol"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0716,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "dify-docs__en__self-host__use-dify__build__new-agent__external-agents",
+        "dify-docs__en__self-host__use-dify__build__new-agent__a2a-endpoint-example",
+        "dify-docs__en__self-host__use-dify__build__new-agent__external-agents"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-HOM-AGENT-network",
+      "category": "homonym",
+      "question": "What does the term 'user agent' refer to in the context of receiving cookies in network protocols?",
+      "gold_docs": [
+        "rfc6265",
+        "rfc7231",
+        "rfc6749",
+        "rfc1945",
+        "rfc1157"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0344,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc6265",
+        "rfc6265",
+        "rfc9110"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-HOM-PIPELINE-ai",
+      "category": "homonym",
+      "question": "What is the purpose of the 'Data Processing' step in the knowledge pipeline described in the passage?",
+      "gold_docs": [
+        "dify-docs__en__self-host__use-dify__knowledge__knowledge-pipeline__readme",
+        "dify-docs__en__cloud__use-dify__knowledge__knowledge-pipeline__readme",
+        "dify-docs__en__cloud__use-dify__knowledge__knowledge-pipeline__create-knowledge-pipeline",
+        "dify-docs__en__cloud__use-dify__knowledge__knowledge-pipeline__publish-knowledge-pipeline",
+        "dify-docs__en__self-host__use-dify__knowledge__knowledge-pipeline__publish-knowledge-pipeline"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0596,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "dify-docs__en__self-host__use-dify__knowledge__knowledge-pipeline__readme",
+        "dify-docs__en__cloud__use-dify__knowledge__knowledge-pipeline__readme",
+        "dify-docs__en__cloud__use-dify__knowledge__knowledge-pipeline__knowledge-pipeline-orchestration"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-HOM-PIPELINE-se",
+      "category": "homonym",
+      "question": "What is the last step of the processing pipeline mentioned in the passage, and what does it do?",
+      "gold_docs": [
+        "system-design-notes__readme",
+        "devops-exercises"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.051,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "system-design-notes__readme",
+        "dify-docs__en__self-host__use-dify__knowledge__knowledge-pipeline__readme",
+        "dify-docs__en__cloud__use-dify__knowledge__knowledge-pipeline__readme"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-HOM-TOKEN-ai",
+      "category": "homonym",
+      "question": "What is the difference between a personal access token and a token in the context of LLMs?",
+      "gold_docs": [
+        "dify-docs__en__self-host__use-dify__workspace__personal-account-management",
+        "dify-docs__en__develop-plugin__dev-guides-and-walkthroughs__tool-oauth",
+        "lightrag-docs__docs__offlinedeployment",
+        "dify-docs__en__cli__personal-access-tokens",
+        "dify-docs__en__cloud__use-dify__workspace__personal-account-management"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.051,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "dify-docs__en__cli__personal-access-tokens",
+        "dify-docs__en__cli__scripts-and-ci",
+        "dify-docs__en__cli__connect-over-mcp"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-HOM-TOKEN-network",
+      "category": "homonym",
+      "question": "What is the HTTP request format when sending an access token using the URI query parameter method?",
+      "gold_docs": [
+        "rfc6750",
+        "rfc6749",
+        "rfc2697",
+        "rfc2698",
+        "rfc9000"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0748,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc6750",
+        "rfc6750",
+        "rfc6749"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-HOM-PROXY-ai",
+      "category": "homonym",
+      "question": "How can I ensure that login sessions work correctly when my frontend and backend are hosted on different subdomains behind a reverse proxy?",
+      "gold_docs": [
+        "dify-docs__en__self-host__deploy__quick-start__faqs",
+        "fastapi-docs__docs__en__docs__advanced__behind-a-proxy",
+        "fastapi-docs__docs__en__docs__deployment__https",
+        "dify-docs__en__self-host__deploy__troubleshooting__docker-issues",
+        "dify-docs__en__cli__reference__configuration"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0345,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "dify-docs__en__self-host__deploy__quick-start__faqs",
+        "dify-docs__en__self-host__deploy__advanced-deployments__local-source-code",
+        "dify-docs__en__self-host__deploy__configuration__environments"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-HOM-ROUTER-ai",
+      "category": "homonym",
+      "question": "What is the purpose of including `users.router` and `items.router` in the main FastAPI application using `app.include_router()`?",
+      "gold_docs": [
+        "fastapi-docs__docs__en__docs__tutorial__bigger-applications",
+        "fastapi-docs__docs__en__docs__advanced__request-body-limits",
+        "fastapi-docs__docs__en__docs__advanced__openapi-callbacks",
+        "fastapi-docs__docs__en__docs__tutorial__frontend",
+        "fastapi-docs__docs__en__docs__how-to__custom-request-and-route"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0701,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "fastapi-docs__docs__en__docs__tutorial__bigger-applications",
+        "fastapi-docs__docs__en__docs__tutorial__bigger-applications",
+        "fastapi-docs__docs__en__docs__tutorial__bigger-applications"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-HOM-ROUTER-network",
+      "category": "homonym",
+      "question": "What does the term 'Router' refer to in the context of the shortest-path tree calculation in Section 16.1.1?",
+      "gold_docs": [
+        "rfc2328",
+        "rfc2453",
+        "rfc3022",
+        "rfc3168",
+        "rfc1191"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.038,
+      "dense_top": 0.0,
+      "bm25_hits": 3,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc2328",
+        "rfc1157",
+        "rfc7541"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-HOM-RETRY-network",
+      "category": "homonym",
+      "question": "What does the term 'Retry' mean in the context of BGP connection management when a TcpConnectionFails event occurs?",
+      "gold_docs": [
+        "rfc4271",
+        "rfc9000",
+        "rfc8446",
+        "rfc7231",
+        "rfc9112"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0355,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc4271",
+        "rfc4271",
+        "rfc4271"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-HOM-SESSION-ai",
+      "category": "homonym",
+      "question": "How do I end my session on the server when I'm done working with a machine?",
+      "gold_docs": [
+        "dify-docs__en__cli__manage-sign-in",
+        "fastapi-docs__docs__en__docs__advanced__advanced-dependencies",
+        "dify-docs__en__develop-plugin__features-and-specs__advanced-development__reverse-invocation-tool",
+        "dify-docs__en__develop-plugin__features-and-specs__advanced-development__reverse-invocation-model",
+        "dify-docs__en__cli__upgrade-across-1-18"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0679,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "dify-docs__en__cli__manage-sign-in",
+        "dify-docs__en__cli__scripts-and-ci",
+        "dify-docs__en__cli__upgrade-across-1-18"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-HOM-SESSION-network",
+      "category": "homonym",
+      "question": "What must be ensured for all requests and responses in a session to be correctly translated by NAT routers?",
+      "gold_docs": [
+        "rfc3022",
+        "rfc3550",
+        "rfc5246",
+        "rfc6265",
+        "rfc8446"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0455,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc3022",
+        "rfc3022",
+        "fastapi-docs__docs__en__docs__advanced__behind-a-proxy"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-HOM-CACHE-ai",
+      "category": "homonym",
+      "question": "What happens if the cache directory specified by `TIKTOKEN_CACHE_DIR` fails to write an encoding in LightRAG?",
+      "gold_docs": [
+        "lightrag-docs__docs__offlinedeployment",
+        "dify-docs__en__cloud__use-dify__debug__step-run",
+        "dify-docs__en__self-host__use-dify__debug__step-run",
+        "lightrag-docs__docs__design__purgerecoverycontract",
+        "fastapi-docs__docs__en__docs__tutorial__dependencies__sub-dependencies"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0543,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "lightrag-docs__docs__offlinedeployment",
+        "lightrag-docs__docs__offlinedeployment",
+        "lightrag-docs__docs__offlinedeployment"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-HOM-CACHE-network",
+      "category": "homonym",
+      "question": "What is the purpose of Cache-Control and Expires headers in HTTP/1.1 according to RFC 7234?",
+      "gold_docs": [
+        "rfc9111",
+        "rfc7234",
+        "rfc2616",
+        "rfc7232",
+        "rfc1034"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0502,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc9111",
+        "rfc9111",
+        "rfc8200"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-HOM-EMBEDDING-ai",
+      "category": "homonym",
+      "question": "What does the term 'embedding' mean in the context of this text task prefix configuration?",
+      "gold_docs": [
+        "lightrag-docs__docs__asymmetricembedding",
+        "dify-docs__en__cloud__use-dify__knowledge-base__multimodal-retrieval",
+        "pgvector",
+        "dify-docs__en__cloud__use-dify__knowledge__manage-knowledge__introduction",
+        "lightrag-docs__docs__dockerdeployment"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0466,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "lightrag-docs__docs__asymmetricembedding",
+        "lightrag-docs__docs__asymmetricembedding",
+        "lightrag-docs__docs__llmprovideroptions"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-HOM-EMBEDDING-se",
+      "category": "homonym",
+      "question": "What does 'embedding' mean in the context of the X-Frame-Options header?",
+      "gold_docs": [
+        "node-sections__sections__security__secureheaders"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0579,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "node-sections__sections__security__secureheaders",
+        "rfc6749",
+        "lightrag-docs__docs__llmprovideroptions"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-HOM-CHUNK-ai",
+      "category": "homonym",
+      "question": "What are the two modes for creating parent chunks in the Full Doc mode, and what are their respective advantages?",
+      "gold_docs": [
+        "dify-docs__en__cloud__use-dify__knowledge__create-knowledge__chunking-and-cleaning-text",
+        "dify-docs__en__self-host__use-dify__knowledge__manage-knowledge__maintain-knowledge-documents",
+        "dify-docs__en__cloud__use-dify__knowledge__manage-knowledge__maintain-knowledge-documents",
+        "dify-docs__en__self-host__use-dify__knowledge__create-knowledge__chunking-and-cleaning-text",
+        "dify-docs__en__api-reference__guides__knowledge"
+      ],
+      "verdict": "none",
+      "bm25_top": 0.018,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 2,
+      "gold_rank_bm25": null,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "lightrag-docs__docs__paragraphsemanticchunking",
+        "lightrag-docs__docs__design__opensearchdegreeranking",
+        "rfc1918"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-HOM-CHUNK-network",
+      "category": "homonym",
+      "question": "What is the meaning of 'chunked' in the context of HTTP transfer encoding?",
+      "gold_docs": [
+        "rfc9112",
+        "rfc7230",
+        "rfc2616",
+        "rfc3550",
+        "rfc9110"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0525,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc9112",
+        "rfc9112",
+        "rfc9112"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-HOM-CONTEXT-ai",
+      "category": "homonym",
+      "question": "What is the context of the `add` function in the provided server code?",
+      "gold_docs": [
+        "mcp-python-sdk",
+        "lightrag-docs__docs__reproduce",
+        "dify-docs__en__cloud__use-dify__publish__webapp__chatflow-webapp",
+        "dify-docs__en__cloud__use-dify__debug__error-type",
+        "fastapi-docs__docs__en__docs__tutorial__dependencies__dependencies-with-yield"
+      ],
+      "verdict": "none",
+      "bm25_top": 0.0596,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 1,
+      "gold_rank_bm25": null,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "fastapi-docs__docs__en__docs__tutorial__debugging",
+        "awesome-ai-agents",
+        "node-sections__sections__errorhandling__returningpromises"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-HOM-CONTEXT-se",
+      "category": "homonym",
+      "question": "What is the context in which the Now method is being added to the Task in this refactoring example?",
+      "gold_docs": [
+        "eng-practices-docs__review__developer__cl-descriptions",
+        "node-sections__sections__production__assigntransactionid",
+        "eng-practices-docs__review__reviewer__looking-for",
+        "ddd-hexagon-notes__readme",
+        "node-best-practices"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.071,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "eng-practices-docs__review__developer__cl-descriptions",
+        "eng-practices-docs__review__reviewer__looking-for",
+        "dify-docs__en__self-host__use-dify__build__new-agent__a2a-endpoint-example"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-HOM-KERNEL-ai",
+      "category": "homonym",
+      "question": "What optimized attention kernel is used in vLLM for fast model execution?",
+      "gold_docs": [
+        "vllm",
+        "transformers",
+        "ollama",
+        "dify-docs__en__self-host__deploy__configuration__environments"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0624,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 1,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "vllm",
+        "transformers",
+        "node-sections__sections__production__delegatetoproxy"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-HOM-ROUTING-ai",
+      "category": "homonym",
+      "question": "What does client-side routing mean in the context of single-page apps (SPAs)?",
+      "gold_docs": [
+        "fastapi-docs__docs__en__docs__tutorial__frontend",
+        "lightrag-docs__docs__thirdpartyparser",
+        "lightrag-docs__docs__programingwithcore",
+        "lightrag-docs__docs__lightrag-api-server",
+        "lightrag-docs__docs__fileprocessingpipeline"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0589,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "fastapi-docs__docs__en__docs__tutorial__frontend",
+        "fastapi-docs__docs__en__docs__tutorial__frontend",
+        "lightrag-docs__docs__programingwithcore"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-HOM-ROUTING-network",
+      "category": "homonym",
+      "question": "What does routing mean in the context of the RIP protocol according to the passage?",
+      "gold_docs": [
+        "rfc1058",
+        "rfc2453",
+        "rfc2328",
+        "rfc8200",
+        "rfc1918"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0523,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc2453",
+        "rfc1058",
+        "rfc2453"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-HOM-MEMORY-ai",
+      "category": "homonym",
+      "question": "What kind of memory communication is used between the Agent Workers and Services in the in-memory hosting scenario?",
+      "gold_docs": [
+        "autogen-docs__docs__design__05-services",
+        "fastapi-docs__docs__en__docs__deployment__concepts",
+        "dify-docs__en__cloud__use-dify__nodes__variable-assigner",
+        "langgraph",
+        "lightrag-docs__docs__design__pdfextractionbudget"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0444,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 3,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "autogen-docs__docs__design__05-services",
+        "autogen-docs__docs__design__05-services",
+        "fastapi-docs__docs__en__docs__deployment__concepts"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-HOM-MEMORY-se",
+      "category": "homonym",
+      "question": "What does 'memory' refer to in the context of setting limits for Docker containers and V8 environments?",
+      "gold_docs": [
+        "node-sections__sections__docker__memory-limit",
+        "node-sections__sections__production__measurememory",
+        "node-sections__sections__production__productioncode",
+        "node-sections__sections__production__createmaintenanceendpoint",
+        "every-programmer"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0524,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "node-sections__sections__docker__memory-limit",
+        "node-sections__sections__docker__memory-limit",
+        "node-sections__sections__security__non-root-user"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-HOM-INDEX-se",
+      "category": "homonym",
+      "question": "What does 'Index' refer to in the context of Google's Code Review Guidelines?",
+      "gold_docs": [
+        "eng-practices",
+        "eng-practices-docs__review__index",
+        "node-sections__sections__security__secureheaders",
+        "ciu",
+        "node-sections__sections__security__ormodmusage"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0561,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "eng-practices",
+        "eng-practices-docs__review__developer__index",
+        "eng-practices-docs__review__reviewer__looking-for"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-HOM-QUEUE-network",
+      "category": "homonym",
+      "question": "What does the term 'queue' refer to in the context of SACK option in TCP?",
+      "gold_docs": [
+        "rfc2018",
+        "rfc3168",
+        "rfc793",
+        "rfc9293",
+        "rfc7323"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0433,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc2018",
+        "rfc2018",
+        "rfc2018"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-HOM-STREAM-ai",
+      "category": "homonym",
+      "question": "How can a regular function in FastAPI use `yield` to generate a `StreamingResponse`?",
+      "gold_docs": [
+        "fastapi-docs__docs__en__docs__advanced__stream-data",
+        "fastapi-docs__docs__en__docs__tutorial__stream-json-lines",
+        "dify-docs__en__self-host__use-dify__nodes__answer",
+        "dify-docs__en__api-reference__guides__streaming",
+        "dify-docs__en__cloud__use-dify__nodes__answer"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0675,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "fastapi-docs__docs__en__docs__advanced__stream-data",
+        "fastapi-docs__docs__en__docs__tutorial__stream-json-lines",
+        "fastapi-docs__docs__en__docs__advanced__advanced-dependencies"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-HOM-STREAM-network",
+      "category": "homonym",
+      "question": "What does the error code 0x5 indicate in the context of TCP stream handling?",
+      "gold_docs": [
+        "rfc7540",
+        "rfc9113",
+        "rfc9000",
+        "rfc8441",
+        "rfc2698"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0489,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc9113",
+        "rfc9113",
+        "rfc9113"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-HOM-TRACE-ai",
+      "category": "homonym",
+      "question": "How can I ensure that API runs started through my service's HTTP client join the existing trace in Dify?",
+      "gold_docs": [
+        "dify-docs__en__cloud__use-dify__monitor__integrations__integrate-opentelemetry",
+        "dify-docs__en__self-host__use-dify__monitor__integrations__integrate-opentelemetry",
+        "dify-docs__en__self-host__use-dify__monitor__integrations__integrate-langfuse",
+        "dify-docs__en__cloud__use-dify__monitor__integrations__integrate-langfuse",
+        "dify-docs__en__self-host__use-dify__monitor__integrations__integrate-opik"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0606,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "dify-docs__en__cloud__use-dify__monitor__integrations__integrate-opentelemetry",
+        "dify-docs__en__self-host__use-dify__monitor__integrations__integrate-opentelemetry",
+        "dify-docs__en__cloud__use-dify__monitor__integrations__integrate-opentelemetry"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-HOM-TRACE-network",
+      "category": "homonym",
+      "question": "How can I trace the path a packet takes from my computer to a remote server using a command-line tool?",
+      "gold_docs": [
+        "secret-knowledge",
+        "rfc7231",
+        "rfc9110",
+        "rfc2616",
+        "rfc7230"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0279,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 1,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "secret-knowledge",
+        "fastapi-docs__docs__en__docs__advanced__behind-a-proxy",
+        "secret-knowledge"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-HOM-TRACE-se",
+      "category": "homonym",
+      "question": "What would the stack trace look like if `syncFn` is not marked as `async` in the example provided?",
+      "gold_docs": [
+        "node-sections__sections__errorhandling__returningpromises",
+        "node-sections__sections__security__hideerrors",
+        "node-sections__sections__production__measurememory",
+        "node-sections__sections__production__assigntransactionid",
+        "node-sections__sections__errorhandling__useonlythebuiltinerror"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0371,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 1,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "fastapi-docs__docs__en__docs__advanced__async-tests",
+        "node-sections__sections__errorhandling__useonlythebuiltinerror",
+        "node-sections__sections__errorhandling__returningpromises"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-HOM-TIMEOUT-network",
+      "category": "homonym",
+      "question": "What happens if the user timeout information is not provided during the OPEN call for a TCP connection?",
+      "gold_docs": [
+        "rfc793",
+        "rfc1191",
+        "rfc2581",
+        "rfc5681",
+        "rfc2018"
+      ],
+      "verdict": "none",
+      "bm25_top": 0.066,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": null,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc9293",
+        "rfc9293",
+        "rfc9293"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-HOM-CLUSTER-ai",
+      "category": "homonym",
+      "question": "What does 'cluster' refer to in the context of the passage when discussing container replication and load balancing?",
+      "gold_docs": [
+        "fastapi-docs__docs__en__docs__deployment__docker",
+        "milvus",
+        "dify-docs__en__self-host__deploy__configuration__environments"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0395,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "fastapi-docs__docs__en__docs__deployment__docker",
+        "fastapi-docs__docs__en__docs__deployment__docker",
+        "fastapi-docs__docs__en__docs__deployment__docker"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-HOM-PROXY-network",
+      "category": "homonym",
+      "question": "What must a proxy do with 1xx responses according to the passage unless certain conditions are met?",
+      "gold_docs": [
+        "rfc2616",
+        "rfc7230",
+        "rfc9110",
+        "rfc9112",
+        "secret-knowledge"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0401,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 1,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc9110",
+        "rfc9111",
+        "rfc9111"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-HOM-INDEX-ai",
+      "category": "homonym",
+      "question": "How can I create a vector store index using OpenAI in this project?",
+      "gold_docs": [
+        "llama-index",
+        "pageindex",
+        "lightrag-docs__docs__milvusconfigurationguide",
+        "dify-docs__en__cloud__use-dify__knowledge__manage-knowledge__introduction",
+        "pgvector"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0572,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "pgvector",
+        "pgvector",
+        "pgvector"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-HOM-QUEUE-se",
+      "category": "homonym",
+      "question": "What happens to the new order after it is saved in the application, in terms of message queue?",
+      "gold_docs": [
+        "node-sections__sections__testingandquality__test-five-outcomes",
+        "sdp",
+        "system-design-notes__readme",
+        "ciu",
+        "node-best-practices"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0493,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 1,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "node-sections__sections__testingandquality__test-five-outcomes",
+        "devops-exercises",
+        "node-best-practices"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-HOM-TIMEOUT-ai",
+      "category": "homonym",
+      "question": "What happens if the `--wait-timeout` is reached while using `documents status --wait`?",
+      "gold_docs": [
+        "lightrag-docs__docs__clientcli",
+        "dify-docs__en__cloud__use-dify__nodes__http-request",
+        "lightrag-docs__docs__rolespecificllmconfiguration",
+        "dify-docs__en__cli__reference__configuration",
+        "dify-docs__en__cloud__use-dify__workspace__tools"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0467,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 1,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "mineru",
+        "lightrag-docs__docs__clientcli",
+        "rfc9293"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-HOM-CLUSTER-se",
+      "category": "homonym",
+      "question": "How does the Node.js Cluster module help in utilizing all CPU cores for a web application?",
+      "gold_docs": [
+        "node-sections__sections__production__utilizecpu",
+        "node-sections__sections__docker__restart-and-replicate-processes",
+        "node-sections__sections__production__guardprocess",
+        "devops-exercises",
+        "system-design-notes__readme"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0443,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "node-sections__sections__production__utilizecpu",
+        "node-best-practices",
+        "node-sections__sections__security__dependencysecurity"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-HOM-FUNCTION-se",
+      "category": "homonym",
+      "question": "What is the role of a function in handling errors when using promises in JavaScript?",
+      "gold_docs": [
+        "node-sections__sections__errorhandling__asyncerrorhandling",
+        "node-sections__sections__security__avoideval",
+        "node-sections__sections__errorhandling__returningpromises",
+        "node-sections__sections__testingandquality__test-middlewares",
+        "node-sections__sections__errorhandling__failfast"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.057,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "node-sections__sections__errorhandling__asyncerrorhandling",
+        "node-sections__sections__errorhandling__asyncerrorhandling",
+        "node-sections__sections__errorhandling__catchunhandledpromiserejection"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-MH-TCP-HANDSHAKE",
+      "category": "multi_hop",
+      "question": "Compare how RFC 793 and RFC 9293 describe the TCP three-way handshake and connection establishment, and explain what RFC 9293 changed or clarified.",
+      "gold_docs": [
+        "rfc793",
+        "rfc9293"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0438,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 3,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc1122",
+        "rfc1122",
+        "rfc1122"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-MH-TCP-CONGESTION",
+      "category": "multi_hop",
+      "question": "Compare the TCP congestion control specification in RFC 2581 and RFC 5681. What did RFC 5681 revise?",
+      "gold_docs": [
+        "rfc2581",
+        "rfc5681"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0669,
+      "dense_top": 0.0,
+      "bm25_hits": 21,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 1,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc9293",
+        "rfc5681",
+        "rfc9293"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-MH-HTTP-SEMANTICS",
+      "category": "multi_hop",
+      "question": "Compare how HTTP method semantics evolved across RFC 2616, RFC 7231, and RFC 9110. Which document is authoritative now?",
+      "gold_docs": [
+        "rfc2616",
+        "rfc7231",
+        "rfc9110"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0274,
+      "dense_top": 0.0,
+      "bm25_hits": 15,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc9110",
+        "rfc9110",
+        "rfc9110"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-MH-HTTP-CACHING",
+      "category": "multi_hop",
+      "question": "Compare the HTTP caching rules in RFC 7234 and RFC 9111, and explain what changed.",
+      "gold_docs": [
+        "rfc7234",
+        "rfc9111"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0521,
+      "dense_top": 0.0,
+      "bm25_hits": 10,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc9111",
+        "rfc9111",
+        "rfc9113"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-MH-HTTP2",
+      "category": "multi_hop",
+      "question": "Compare the HTTP/2 specification in RFC 7540 and RFC 9113.",
+      "gold_docs": [
+        "rfc7540",
+        "rfc9113"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0573,
+      "dense_top": 0.0,
+      "bm25_hits": 21,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc9113",
+        "rfc9000",
+        "rfc9113"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-MH-TLS-HANDSHAKE",
+      "category": "multi_hop",
+      "question": "Compare the handshake in RFC 5246 (TLS 1.2) and RFC 8446 (TLS 1.3). Why does TLS 1.3 need fewer round trips?",
+      "gold_docs": [
+        "rfc5246",
+        "rfc8446"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0229,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 1,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc6749",
+        "rfc8446",
+        "rfc7541"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-MH-DNS-RESOLUTION",
+      "category": "multi_hop",
+      "question": "Using RFC 1034 and RFC 1035, explain how recursive and iterative DNS resolution work.",
+      "gold_docs": [
+        "rfc1034",
+        "rfc1035"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0305,
+      "dense_top": 0.0,
+      "bm25_hits": 20,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 2,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc6891",
+        "rfc6891",
+        "rfc1034"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-MH-SNMP-USM",
+      "category": "multi_hop",
+      "question": "Using RFC 3411 and RFC 3414, explain SNMPv3 USM authentication and privacy processing.",
+      "gold_docs": [
+        "rfc3411",
+        "rfc3414"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0366,
+      "dense_top": 0.0,
+      "bm25_hits": 17,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc3411",
+        "rfc3416",
+        "rfc3412"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-MH-OAUTH-BEARER",
+      "category": "multi_hop",
+      "question": "Using RFC 6749 and RFC 6750, explain how a bearer token is obtained and how it is sent with a request.",
+      "gold_docs": [
+        "rfc6749",
+        "rfc6750"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0459,
+      "dense_top": 0.0,
+      "bm25_hits": 11,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc6750",
+        "rfc6749",
+        "rfc6749"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-MH-TCP-QUIC",
+      "category": "multi_hop",
+      "question": "Compare connection establishment in TCP (RFC 793) and QUIC (RFC 9000). What problem does QUIC solve?",
+      "gold_docs": [
+        "rfc793",
+        "rfc9000"
+      ],
+      "verdict": "weak",
+      "bm25_top": 0.0388,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 26,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc9293",
+        "rfc1122",
+        "rfc1122"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-MH-RAG-VS-GRAPH",
+      "category": "multi_hop",
+      "question": "Using the LightRAG retrieval-mode and paragraph-semantic-chunking documents, explain how graph-enhanced retrieval differs from pure vector retrieval.",
+      "gold_docs": [
+        "lightrag-docs__docs__explorelightrag",
+        "lightrag-docs__docs__paragraphsemanticchunking"
+      ],
+      "verdict": "weak",
+      "bm25_top": 0.0396,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 20,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "lightrag",
+        "lightrag",
+        "lightrag-docs__docs__lightrag-api-server"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-MH-CROSS-THREEWAYHANDSHAKE",
+      "category": "multi_hop",
+      "question": "Compare how 'three-way handshake' is described in rfc9293 and rfc793. Do the two descriptions agree, and where do they differ?",
+      "gold_docs": [
+        "rfc9293",
+        "rfc793"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0282,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 4,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc1122",
+        "rfc3168",
+        "rfc1122"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-MH-CROSS-CONGESTIONWINDOW",
+      "category": "multi_hop",
+      "question": "Compare how 'congestion window' is described in rfc3168 and rfc5681. Do the two descriptions agree, and where do they differ?",
+      "gold_docs": [
+        "rfc3168",
+        "rfc5681"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0324,
+      "dense_top": 0.0,
+      "bm25_hits": 29,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 2,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc9293",
+        "rfc9293",
+        "rfc5681"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-MH-CROSS-RETRANSMISSIONTIMEOUT",
+      "category": "multi_hop",
+      "question": "Compare how 'retransmission timeout' is described in rfc1122 and rfc9293. Do the two descriptions agree, and where do they differ?",
+      "gold_docs": [
+        "rfc1122",
+        "rfc9293"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0236,
+      "dense_top": 0.0,
+      "bm25_hits": 37,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc9293",
+        "rfc6298",
+        "rfc9293"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-MH-CROSS-SELECTIVEACKNOWLEDGMENT",
+      "category": "multi_hop",
+      "question": "Compare how 'selective acknowledgment' is described in rfc2018 and rfc7323. Do the two descriptions agree, and where do they differ?",
+      "gold_docs": [
+        "rfc2018",
+        "rfc7323"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0256,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 2,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc9000",
+        "rfc9293",
+        "rfc7323"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-MH-CROSS-FLOWCONTROL",
+      "category": "multi_hop",
+      "question": "Compare how 'flow control' is described in rfc9000 and rfc9113. Do the two descriptions agree, and where do they differ?",
+      "gold_docs": [
+        "rfc9000",
+        "rfc9113"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0205,
+      "dense_top": 0.0,
+      "bm25_hits": 21,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 1,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc9293",
+        "rfc9113",
+        "rfc9110"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-MH-CROSS-CHUNKEDTRANSFER",
+      "category": "multi_hop",
+      "question": "Compare how 'chunked transfer' is described in rfc9112 and rfc7230. Do the two descriptions agree, and where do they differ?",
+      "gold_docs": [
+        "rfc9112",
+        "rfc7230"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0228,
+      "dense_top": 0.0,
+      "bm25_hits": 24,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 3,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc9110",
+        "rfc7541",
+        "rfc8441"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-MH-CROSS-BEARERTOKEN",
+      "category": "multi_hop",
+      "question": "Compare how 'bearer token' is described in rfc6750 and dify-docs__en__self-host__deploy__configuration__environments. Do the two descriptions agree, and where do they differ?",
+      "gold_docs": [
+        "rfc6750",
+        "dify-docs__en__self-host__deploy__configuration__environments"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0241,
+      "dense_top": 0.0,
+      "bm25_hits": 4,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc6750",
+        "rfc6749",
+        "rfc6750"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-MH-CROSS-AUTHORIZATIONCODE",
+      "category": "multi_hop",
+      "question": "Compare how 'authorization code' is described in rfc6749 and dify-docs__en__develop-plugin__dev-guides-and-walkthroughs__tool-oauth. Do the two descriptions agree, and where do they differ?",
+      "gold_docs": [
+        "rfc6749",
+        "dify-docs__en__develop-plugin__dev-guides-and-walkthroughs__tool-oauth"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0237,
+      "dense_top": 0.0,
+      "bm25_hits": 7,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 1,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc6750",
+        "rfc6749",
+        "rfc6749"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-MH-CROSS-VECTORINDEX",
+      "category": "multi_hop",
+      "question": "Compare how 'vector index' is described in lightrag-docs__docs__milvusconfigurationguide and lightrag-docs__docs__explorelightrag. Do the two descriptions agree, and where do they differ?",
+      "gold_docs": [
+        "lightrag-docs__docs__milvusconfigurationguide",
+        "lightrag-docs__docs__explorelightrag"
+      ],
+      "verdict": "none",
+      "bm25_top": 0.0292,
+      "dense_top": 0.0,
+      "bm25_hits": 3,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": null,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "lightrag-docs__docs__programingwithcore",
+        "lightrag-docs__docs__lightrag-api-server",
+        "lightrag"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-MH-CROSS-RERANK",
+      "category": "multi_hop",
+      "question": "Compare how 'rerank' is described in lightrag-docs__docs__lightrag-api-server and lightrag-docs__docs__explorelightrag. Do the two descriptions agree, and where do they differ?",
+      "gold_docs": [
+        "lightrag-docs__docs__lightrag-api-server",
+        "lightrag-docs__docs__explorelightrag"
+      ],
+      "verdict": "weak",
+      "bm25_top": 0.0246,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 23,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc1058",
+        "crewai",
+        "dify-docs__en__self-host__use-dify__build__new-agent__build"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-MH-CROSS-EMBEDDINGMODEL",
+      "category": "multi_hop",
+      "question": "Compare how 'embedding model' is described in lightrag and lightrag-docs__docs__lightrag-api-server. Do the two descriptions agree, and where do they differ?",
+      "gold_docs": [
+        "lightrag",
+        "lightrag-docs__docs__lightrag-api-server"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0368,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 3,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "lightrag-docs__docs__programingwithcore",
+        "lightrag-docs__docs__llmprovideroptions",
+        "lightrag-docs__docs__explorelightrag"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-MH-CROSS-KNOWLEDGEBASE",
+      "category": "multi_hop",
+      "question": "Compare how 'knowledge base' is described in dify-docs__en__api-reference__guides__knowledge and dify-docs__en__cloud__use-dify__build__new-agent__build. Do the two descriptions agree, and where do they differ?",
+      "gold_docs": [
+        "dify-docs__en__api-reference__guides__knowledge",
+        "dify-docs__en__cloud__use-dify__build__new-agent__build"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0714,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 3,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "dify-docs__en__cloud__use-dify__knowledge-base__upgrade-from-classic",
+        "dify-docs__en__cloud__use-dify__knowledge-base__use-knowledge-in-apps",
+        "dify-docs__en__cloud__use-dify__knowledge-base__use-knowledge-in-apps"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-MH-CROSS-MCPSERVER",
+      "category": "multi_hop",
+      "question": "Compare how 'mcp server' is described in autorag and dify-docs__en__self-host__use-dify__workspace__tools. Do the two descriptions agree, and where do they differ?",
+      "gold_docs": [
+        "autorag",
+        "dify-docs__en__self-host__use-dify__workspace__tools"
+      ],
+      "verdict": "none",
+      "bm25_top": 0.0339,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": null,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "dify-docs__en__self-host__use-dify__build__new-agent__prepare-external-agents",
+        "dify-docs__en__self-host__use-dify__build__chatbot",
+        "crewai"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-MH-CROSS-SANDBOX",
+      "category": "multi_hop",
+      "question": "Compare how 'sandbox' is described in dify-docs__en__self-host__deploy__configuration__environments and weknora. Do the two descriptions agree, and where do they differ?",
+      "gold_docs": [
+        "dify-docs__en__self-host__deploy__configuration__environments",
+        "weknora"
+      ],
+      "verdict": "none",
+      "bm25_top": 0.0513,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": null,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "dify-docs__en__self-host__use-dify__build__new-agent__overview",
+        "dify-docs__en__self-host__deploy__quick-start__docker-compose",
+        "dify-docs__en__self-host__deploy__quick-start__docker-compose"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-MH-CROSS-HMAC",
+      "category": "multi_hop",
+      "question": "Compare how 'hmac' is described in rfc3414 and rfc5246. Do the two descriptions agree, and where do they differ?",
+      "gold_docs": [
+        "rfc3414",
+        "rfc5246"
+      ],
+      "verdict": "weak",
+      "bm25_top": 0.0233,
+      "dense_top": 0.0,
+      "bm25_hits": 16,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 13,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc3416",
+        "rfc8446",
+        "rfc9113"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-MH-CROSS-CERTIFICATECHAIN",
+      "category": "multi_hop",
+      "question": "Compare how 'certificate chain' is described in rfc8446 and rfc5246. Do the two descriptions agree, and where do they differ?",
+      "gold_docs": [
+        "rfc8446",
+        "rfc5246"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0218,
+      "dense_top": 0.0,
+      "bm25_hits": 20,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc8446",
+        "rfc6750",
+        "rfc8446"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-MH-CROSS-SESSIONRESUMPTION",
+      "category": "multi_hop",
+      "question": "Compare how 'session resumption' is described in rfc5246 and rfc8446. Do the two descriptions agree, and where do they differ?",
+      "gold_docs": [
+        "rfc5246",
+        "rfc8446"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0256,
+      "dense_top": 0.0,
+      "bm25_hits": 20,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc8446",
+        "rfc8446",
+        "rfc9000"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-MH-CROSS-CACHING",
+      "category": "multi_hop",
+      "question": "Compare how 'caching' is described in rfc9110 and system-design-notes__readme. Do the two descriptions agree, and where do they differ?",
+      "gold_docs": [
+        "rfc9110",
+        "system-design-notes__readme"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0218,
+      "dense_top": 0.0,
+      "bm25_hits": 6,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 4,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc9112",
+        "rfc9113",
+        "fastapi-docs__docs__en__docs__how-to__authentication-error-status-code"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-MH-CROSS-CONTEXTWINDOW",
+      "category": "multi_hop",
+      "question": "Compare how 'context window' is described in dify-docs__en__self-host__use-dify__knowledge__create-knowledge__setting-indexing-methods and dify-docs__en__cloud__use-dify__knowledge__create-knowledge__setting-indexing-methods. Do the two descriptions agree, and where do they differ?",
+      "gold_docs": [
+        "dify-docs__en__self-host__use-dify__knowledge__create-knowledge__setting-indexing-methods",
+        "dify-docs__en__cloud__use-dify__knowledge__create-knowledge__setting-indexing-methods"
+      ],
+      "verdict": "none",
+      "bm25_top": 0.0339,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": null,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "dify-docs__en__self-host__use-dify__build__new-agent__prepare-external-agents",
+        "dify-docs__en__self-host__use-dify__build__chatbot",
+        "dify-docs__en__cloud__use-dify__build__agent"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-MH-CROSS-MESSAGEQUEUE",
+      "category": "multi_hop",
+      "question": "Compare how 'message queue' is described in system-design-notes__readme and sdp. Do the two descriptions agree, and where do they differ?",
+      "gold_docs": [
+        "system-design-notes__readme",
+        "sdp"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0228,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 6,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc1945",
+        "rfc1058",
+        "rfc3414"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-MH-CROSS-RATELIMITING",
+      "category": "multi_hop",
+      "question": "Compare how 'rate limiting' is described in system-design-notes__readme and node-sections__sections__security__limitrequests. Do the two descriptions agree, and where do they differ?",
+      "gold_docs": [
+        "system-design-notes__readme",
+        "node-sections__sections__security__limitrequests"
+      ],
+      "verdict": "none",
+      "bm25_top": 0.0266,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 1,
+      "gold_rank_bm25": null,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "node-best-practices",
+        "rfc9000",
+        "dify-docs__en__cloud__use-dify__nodes__agent"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-MH-CROSS-IDEMPOTENCY",
+      "category": "multi_hop",
+      "question": "Compare how 'idempotency' is described in system-design-notes__readme and dify-docs__en__api-reference__guides__knowledge-base. Do the two descriptions agree, and where do they differ?",
+      "gold_docs": [
+        "system-design-notes__readme",
+        "dify-docs__en__api-reference__guides__knowledge-base"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0293,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "dify-docs__en__api-reference__guides__knowledge-base",
+        "dify-docs__en__cloud__use-dify__build__agent",
+        "dify-docs__en__api-reference__guides__knowledge-base"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-MH-CROSS-CERTIFICATEAUTHORITY",
+      "category": "multi_hop",
+      "question": "Compare how 'certificate authority' is described in secret-knowledge and rfc5246. Do the two descriptions agree, and where do they differ?",
+      "gold_docs": [
+        "secret-knowledge",
+        "rfc5246"
+      ],
+      "verdict": "none",
+      "bm25_top": 0.0205,
+      "dense_top": 0.0,
+      "bm25_hits": 7,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": null,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc6750",
+        "rfc8446",
+        "rfc9113"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-MH-CROSS-KEEPALIVE",
+      "category": "multi_hop",
+      "question": "Compare how 'keep-alive' is described in rfc1122 and rfc9293. Do the two descriptions agree, and where do they differ?",
+      "gold_docs": [
+        "rfc1122",
+        "rfc9293"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0189,
+      "dense_top": 0.0,
+      "bm25_hits": 37,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc9293",
+        "rfc3168",
+        "rfc9113"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-MH-CROSS-ACKNOWLEDGMENT",
+      "category": "multi_hop",
+      "question": "Compare how 'acknowledgment' is described in rfc9293 and rfc793. Do the two descriptions agree, and where do they differ?",
+      "gold_docs": [
+        "rfc9293",
+        "rfc793"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0234,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 3,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc3168",
+        "rfc1122",
+        "rfc1122"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-MH-CROSS-SUBNET",
+      "category": "multi_hop",
+      "question": "Compare how 'subnet' is described in rfc2328 and rfc2453. Do the two descriptions agree, and where do they differ?",
+      "gold_docs": [
+        "rfc2328",
+        "rfc2453"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0047,
+      "dense_top": 0.0,
+      "bm25_hits": 2,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc2328",
+        "rfc2453"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-MH-CROSS-LOADBALANCING",
+      "category": "multi_hop",
+      "question": "Compare how 'load balancing' is described in system-design-notes__readme and devops-exercises. Do the two descriptions agree, and where do they differ?",
+      "gold_docs": [
+        "system-design-notes__readme",
+        "devops-exercises"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0265,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 3,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "sdp",
+        "ciu",
+        "sdp"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-MH-CROSS-APIGATEWAY",
+      "category": "multi_hop",
+      "question": "Compare how 'api gateway' is described in system-design-notes__readme and devops-exercises. Do the two descriptions agree, and where do they differ?",
+      "gold_docs": [
+        "system-design-notes__readme",
+        "devops-exercises"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0228,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 1,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc1945",
+        "system-design-notes__readme",
+        "rfc2453"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-MH-CROSS-CITATION",
+      "category": "multi_hop",
+      "question": "Compare how 'citation' is described in pageindex and weknora. Do the two descriptions agree, and where do they differ?",
+      "gold_docs": [
+        "pageindex",
+        "weknora"
+      ],
+      "verdict": "none",
+      "bm25_top": 0.0319,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": null,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc1058",
+        "rfc9110",
+        "rfc1945"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-MH-CROSS-OBSERVABILITY",
+      "category": "multi_hop",
+      "question": "Compare how 'observability' is described in professional-programming and ollama. Do the two descriptions agree, and where do they differ?",
+      "gold_docs": [
+        "professional-programming",
+        "ollama"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0247,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "professional-programming",
+        "professional-programming",
+        "professional-programming"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-MH-CROSS-TELEMETRY",
+      "category": "multi_hop",
+      "question": "Compare how 'telemetry' is described in fastapi-docs__docs__en__docs__advanced__opentelemetry and dify-docs__en__self-host__use-dify__monitor__integrations__integrate-opentelemetry. Do the two descriptions agree, and where do they differ?",
+      "gold_docs": [
+        "fastapi-docs__docs__en__docs__advanced__opentelemetry",
+        "dify-docs__en__self-host__use-dify__monitor__integrations__integrate-opentelemetry"
+      ],
+      "verdict": "weak",
+      "bm25_top": 0.0509,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 16,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "dify-docs__en__self-host__use-dify__monitor__integrations__integrate-phoenix",
+        "dify-docs__en__cloud__use-dify__monitor__integrations__integrate-phoenix",
+        "dify-docs__en__self-host__use-dify__monitor__integrations__integrate-arize"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-MH-CROSS-STORAGEBACKEND",
+      "category": "multi_hop",
+      "question": "Compare how 'storage backend' is described in lightrag-docs__docs__lightrag-api-server and lightrag. Do the two descriptions agree, and where do they differ?",
+      "gold_docs": [
+        "lightrag-docs__docs__lightrag-api-server",
+        "lightrag"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0336,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 1,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "lightrag-docs__docs__programingwithcore",
+        "lightrag-docs__docs__lightrag-api-server",
+        "rfc9110"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-MH-CROSS-VECTORDATABASE",
+      "category": "multi_hop",
+      "question": "Compare how 'vector database' is described in dify-docs__en__self-host__deploy__configuration__environments and lightrag-docs__docs__programingwithcore. Do the two descriptions agree, and where do they differ?",
+      "gold_docs": [
+        "dify-docs__en__self-host__deploy__configuration__environments",
+        "lightrag-docs__docs__programingwithcore"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0518,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 9,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "dify-docs__en__self-host__deploy__quick-start__docker-compose",
+        "dify-docs__en__self-host__deploy__quick-start__docker-compose",
+        "dify-docs__en__self-host__deploy__quick-start__docker-compose"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-MH-CROSS-DOCUMENTPARSING",
+      "category": "multi_hop",
+      "question": "Compare how 'document parsing' is described in mineru and weknora. Do the two descriptions agree, and where do they differ?",
+      "gold_docs": [
+        "mineru",
+        "weknora"
+      ],
+      "verdict": "none",
+      "bm25_top": 0.0319,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 37,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc1058",
+        "rfc9110",
+        "rfc1945"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-MH-CROSS-RETRIEVALMODE",
+      "category": "multi_hop",
+      "question": "Compare how 'retrieval mode' is described in dify-docs__en__self-host__use-dify__knowledge__integrate-knowledge-within-application and dify-docs__en__cloud__use-dify__knowledge__integrate-knowledge-within-application. Do the two descriptions agree, and where do they differ?",
+      "gold_docs": [
+        "dify-docs__en__self-host__use-dify__knowledge__integrate-knowledge-within-application",
+        "dify-docs__en__cloud__use-dify__knowledge__integrate-knowledge-within-application"
+      ],
+      "verdict": "weak",
+      "bm25_top": 0.0564,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 10,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "dify-docs__en__self-host__use-dify__knowledge__readme",
+        "dify-docs__en__self-host__use-dify__knowledge__connect-external-knowledge-base",
+        "dify-docs__en__cloud__use-dify__knowledge__connect-external-knowledge-base"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-MH-CROSS-KNOWLEDGEGRAPH",
+      "category": "multi_hop",
+      "question": "Compare how 'knowledge graph' is described in lightrag and lightrag-docs__docs__programingwithcore. Do the two descriptions agree, and where do they differ?",
+      "gold_docs": [
+        "lightrag",
+        "lightrag-docs__docs__programingwithcore"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0299,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 1,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "dify-docs__en__self-host__use-dify__build__new-agent__build",
+        "lightrag",
+        "rfc1058"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhatCommandRunsThe",
+      "category": "single_hop",
+      "question": "What command runs the FastAPI application with WebSockets locally?",
+      "gold_docs": [
+        "fastapi-docs__docs__en__docs__advanced__websockets"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0456,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 7,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "fastapi-docs__docs__en__docs__deployment__concepts",
+        "fastapi-docs__docs__en__docs__index",
+        "fastapi"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhatRevisionShouldBe",
+      "category": "single_hop",
+      "question": "What revision should be used when listing document chunks?",
+      "gold_docs": [
+        "dify-docs__en__api-reference__guides__knowledge-base"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0409,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 3,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc3414",
+        "rfc2328",
+        "rfc9110"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-HowDoIUse",
+      "category": "single_hop",
+      "question": "How do I use Jinja2 templating in LLM prompts for loop iteration?",
+      "gold_docs": [
+        "dify-docs__en__cloud__use-dify__nodes__llm"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0585,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 1,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "dify-docs__en__self-host__use-dify__nodes__llm",
+        "dify-docs__en__cloud__use-dify__nodes__llm",
+        "dify-docs__en__cloud__use-dify__nodes__template"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-HowManyIterationsDoes",
+      "category": "single_hop",
+      "question": "How many iterations does bcrypt use by default in this code example?",
+      "gold_docs": [
+        "node-sections__sections__security__userpasswords"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0519,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "node-sections__sections__security__userpasswords",
+        "node-sections__sections__security__userpasswords",
+        "node-sections__sections__production__lockdependencies"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhatHappensIfA",
+      "category": "single_hop",
+      "question": "What happens if a model attribute has no default value?",
+      "gold_docs": [
+        "fastapi-docs__docs__en__docs__tutorial__body"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0609,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "fastapi-docs__docs__en__docs__tutorial__body",
+        "fastapi-docs__docs__en__docs__tutorial__body-fields",
+        "lightrag-docs__docs__programingwithcore"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhyMightResultsBe",
+      "category": "single_hop",
+      "question": "Why might results be out of order after setting ivfflat.iterative_scan to relaxed_order?",
+      "gold_docs": [
+        "pgvector"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0634,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "pgvector",
+        "pgvector",
+        "lightrag-docs__docs__design__pgvectorfilteredsearch"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhatIsTheDefault",
+      "category": "single_hop",
+      "question": "What is the default LLM timeout value in seconds?",
+      "gold_docs": [
+        "lightrag-docs__docs__lightrag-api-server"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0783,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 2,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "lightrag",
+        "lightrag-docs__docs__programingwithcore",
+        "lightrag-docs__docs__lightrag-api-server"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhatIsTheDefault",
+      "category": "single_hop",
+      "question": "What is the default setting for ENABLE_CONTENT_HEADINGS?",
+      "gold_docs": [
+        "lightrag"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0591,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "lightrag",
+        "lightrag-docs__docs__lightrag-api-server",
+        "lightrag-docs__docs__fileprocessingpipeline"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhatCommandShouldI",
+      "category": "single_hop",
+      "question": "What command should I use to restart Weaviate services after migration?",
+      "gold_docs": [
+        "dify-docs__en__self-host__deploy__troubleshooting__weaviate-v4-migration"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0642,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "dify-docs__en__self-host__deploy__troubleshooting__weaviate-v4-migration",
+        "dify-docs__en__self-host__deploy__troubleshooting__weaviate-v4-migration",
+        "dify-docs__en__self-host__deploy__troubleshooting__weaviate-v4-migration"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-HowDoesQuicHandle",
+      "category": "single_hop",
+      "question": "How does QUIC handle ACK frames when they exceed packet size limits?",
+      "gold_docs": [
+        "rfc9000"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.047,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc9000",
+        "rfc9000",
+        "rfc9000"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhatResourcesDoesThe",
+      "category": "single_hop",
+      "question": "What resources does the document recommend for every programmer to know?",
+      "gold_docs": [
+        "every-programmer"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0737,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "every-programmer",
+        "sdp",
+        "professional-programming"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-HowDoesTheSystem",
+      "category": "single_hop",
+      "question": "How does the system notify the sender when a datagram is dropped due to PMTU issues?",
+      "gold_docs": [
+        "rfc1191"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0391,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc1191",
+        "rfc1191",
+        "rfc9000"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhatShouldBeConsidered",
+      "category": "single_hop",
+      "question": "What should be considered for Dify app performance to improve client experience in MCP protocol?",
+      "gold_docs": [
+        "dify-docs__en__cloud__use-dify__publish__publish-mcp"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0422,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "dify-docs__en__cloud__use-dify__publish__publish-mcp",
+        "dify-docs__en__self-host__use-dify__publish__publish-mcp",
+        "dify"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhatHappensIfI",
+      "category": "single_hop",
+      "question": "What happens if I need to use a different API or knowledge source after creating the external knowledge base?",
+      "gold_docs": [
+        "dify-docs__en__cloud__use-dify__knowledge__connect-external-knowledge-base"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0569,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "dify-docs__en__cloud__use-dify__knowledge__connect-external-knowledge-base",
+        "dify-docs__en__self-host__use-dify__knowledge__connect-external-knowledge-base",
+        "dify-docs__en__api-reference__guides__knowledge-base"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhatCommandChecksThe",
+      "category": "single_hop",
+      "question": "What command checks the current .env for issues before exposing LightRAG?",
+      "gold_docs": [
+        "lightrag-docs__docs__interactivesetup"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0543,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 2,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "lightrag-docs__docs__dockerdeployment",
+        "lightrag-docs__docs__lightrag-api-server",
+        "lightrag-docs__docs__interactivesetup"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-HowDoesTheTls",
+      "category": "single_hop",
+      "question": "How does the TLS Termination Proxy handle multiple domains and applications in HTTPS?",
+      "gold_docs": [
+        "fastapi-docs__docs__en__docs__deployment__https"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0768,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "fastapi-docs__docs__en__docs__deployment__https",
+        "fastapi-docs__docs__en__docs__deployment__https",
+        "fastapi-docs__docs__en__docs__deployment__docker"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhatIsTheRanking",
+      "category": "single_hop",
+      "question": "What is the ranking of FastAPI under Uvicorn in the TechEmpower benchmarks for Python frameworks?",
+      "gold_docs": [
+        "fastapi-docs__docs__en__docs__benchmarks"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0642,
+      "dense_top": 0.0,
+      "bm25_hits": 23,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 2,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "fastapi-docs__docs__en__docs__index",
+        "fastapi",
+        "fastapi-docs__docs__en__docs__benchmarks"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-CanFlaskApispecGenerate",
+      "category": "single_hop",
+      "question": "Can Flask-apispec generate OpenAPI schema automatically?",
+      "gold_docs": [
+        "fastapi-docs__docs__en__docs__alternatives"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0702,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "fastapi-docs__docs__en__docs__alternatives",
+        "fastapi-docs__docs__en__docs__alternatives",
+        "fastapi-docs__docs__en__docs__alternatives"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhatCommandLineOptions",
+      "category": "single_hop",
+      "question": "What command-line options are needed to capture only incoming traffic on eth0 for a specific host and port?",
+      "gold_docs": [
+        "secret-knowledge"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0537,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 1,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "secret-knowledge",
+        "secret-knowledge",
+        "secret-knowledge"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhatIsTheDefault",
+      "category": "single_hop",
+      "question": "What is the default memory limit for the Flomo plugin manifest?",
+      "gold_docs": [
+        "dify-docs__en__develop-plugin__dev-guides-and-walkthroughs__develop-flomo-plugin"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0528,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "dify-docs__en__develop-plugin__dev-guides-and-walkthroughs__develop-flomo-plugin",
+        "dify-docs__en__develop-plugin__publishing__faq__faq",
+        "dify-docs__en__self-host__deploy__configuration__environments"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhatIsTheRecommended",
+      "category": "single_hop",
+      "question": "What is the recommended approach for custom image classification using transfer learning?",
+      "gold_docs": [
+        "pbl"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0652,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "pbl",
+        "pbl",
+        "pbl"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhatLanguagesAreSupported",
+      "category": "single_hop",
+      "question": "What languages are supported for the tool's label?",
+      "gold_docs": [
+        "dify-docs__en__develop-plugin__dev-guides-and-walkthroughs__develop-multimodal-data-processing-tool"
+      ],
+      "verdict": "none",
+      "bm25_top": 0.0608,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 1,
+      "gold_rank_bm25": null,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "dify-docs__en__develop-plugin__features-and-specs__plugin-types__general-specifications",
+        "dify-docs__en__develop-plugin__features-and-specs__plugin-types__model-designing-rules",
+        "dify-docs__en__develop-plugin__features-and-specs__plugin-types__general-specifications"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhyWasMyPr",
+      "category": "single_hop",
+      "question": "Why was my PR rejected for having multiple `.difypkg` files?",
+      "gold_docs": [
+        "dify-docs__en__develop-plugin__publishing__faq__faq"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0434,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "dify-docs__en__develop-plugin__publishing__faq__faq",
+        "dify-docs__en__develop-plugin__publishing__faq__faq",
+        "dify-docs__en__cloud__use-dify__workspace__subscription-management"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-HowDoesAlpineReduce",
+      "category": "single_hop",
+      "question": "How does Alpine reduce security risks in Docker images?",
+      "gold_docs": [
+        "node-sections__sections__docker__smaller_base_images"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0467,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 1,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "lightrag-docs__docs__dockerdeployment",
+        "node-sections__sections__docker__smaller_base_images",
+        "node-sections__sections__docker__smaller_base_images"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhatIsTheDefault",
+      "category": "single_hop",
+      "question": "What is the default concurrency level for myengine?",
+      "gold_docs": [
+        "lightrag-docs__docs__thirdpartyparser"
+      ],
+      "verdict": "weak",
+      "bm25_top": 0.0532,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 12,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "lightrag-docs__docs__lightrag-api-server",
+        "lightrag-docs__docs__fileprocessingpipeline",
+        "lightrag-docs__docs__lightrag-api-server"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhatFunctionDeterminesThe",
+      "category": "single_hop",
+      "question": "What function determines the `productName` value in the embed snippet?",
+      "gold_docs": [
+        "dify-docs__en__cloud__use-dify__nodes__user-input"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0504,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 1,
+      "gold_rank_bm25": 1,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "dify-docs__en__self-host__use-dify__nodes__user-input",
+        "dify-docs__en__cloud__use-dify__nodes__user-input",
+        "dify-docs__en__self-host__use-dify__nodes__user-input"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhatAreThePossible",
+      "category": "single_hop",
+      "question": "What are the possible locations for the 'token_type' parameter in OAuth responses?",
+      "gold_docs": [
+        "rfc6749"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0487,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc6749",
+        "rfc6749",
+        "rfc6749"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-HowDoYouCreate",
+      "category": "single_hop",
+      "question": "How do you create a WebSocket in FastAPI?",
+      "gold_docs": [
+        "fastapi-docs__docs__en__docs__advanced__websockets"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0832,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "fastapi-docs__docs__en__docs__advanced__websockets",
+        "fastapi-docs__docs__en__docs__reference__websockets",
+        "fastapi-docs__docs__en__docs__tutorial__bigger-applications"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhatHappensToA",
+      "category": "single_hop",
+      "question": "What happens to a name with a straight quote next to a Hangul syllable under the Hangul quote rule?",
+      "gold_docs": [
+        "lightrag-docs__docs__design__purgerecoverycontract"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0705,
+      "dense_top": 0.0,
+      "bm25_hits": 21,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "lightrag-docs__docs__design__purgerecoverycontract",
+        "lightrag-docs__docs__programingwithcore",
+        "lightrag-docs__docs__design__filebackedsnapshotcontract"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhatHttp11",
+      "category": "single_hop",
+      "question": "What HTTP/1.1 headers are used in the request example?",
+      "gold_docs": [
+        "rfc9113"
+      ],
+      "verdict": "none",
+      "bm25_top": 0.0557,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 31,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc1945",
+        "rfc9110",
+        "fastapi-docs__docs__en__docs__tutorial__middleware"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-HowDoISubscribe",
+      "category": "single_hop",
+      "question": "How do I subscribe a Checker agent to receive TextMessage type in .NET?",
+      "gold_docs": [
+        "autogen-docs__docs__dotnet__core__protobuf-message-types"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0441,
+      "dense_top": 0.0,
+      "bm25_hits": 47,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 1,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "autogen-docs__docs__design__02-topics",
+        "autogen-docs__docs__dotnet__core__protobuf-message-types",
+        "autogen-docs__docs__dotnet__core__protobuf-message-types"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhatIsTheDefault",
+      "category": "single_hop",
+      "question": "What is the default value for `hnsw_ef` in Milvus HNSW index configuration?",
+      "gold_docs": [
+        "lightrag-docs__docs__milvusconfigurationguide"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0699,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "lightrag-docs__docs__milvusconfigurationguide",
+        "pgvector",
+        "lightrag-docs__docs__milvusconfigurationguide"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhatIsTheRequired",
+      "category": "single_hop",
+      "question": "What is the required storage permission setting in the manifest.yaml file?",
+      "gold_docs": [
+        "dify-docs__en__develop-plugin__dev-guides-and-walkthroughs__develop-md-exporter"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0546,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "dify-docs__en__develop-plugin__dev-guides-and-walkthroughs__develop-md-exporter",
+        "dify-docs__en__develop-plugin__dev-guides-and-walkthroughs__develop-flomo-plugin",
+        "dify-docs__en__develop-plugin__features-and-specs__plugin-types__plugin-info-by-manifest"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-HowManyRefinementCycles",
+      "category": "single_hop",
+      "question": "How many refinement cycles does the loop run before exiting?",
+      "gold_docs": [
+        "dify-docs__en__cloud__use-dify__nodes__loop"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0372,
+      "dense_top": 0.0,
+      "bm25_hits": 12,
+      "dense_hits": 0,
+      "noise_in_top10": 2,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "dify-docs__en__cloud__use-dify__nodes__loop",
+        "dify-docs__en__cloud__use-dify__nodes__loop",
+        "lightrag-docs__docs__design__purgerecoverycontract"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhatIsTheMaximum",
+      "category": "single_hop",
+      "question": "What is the maximum length for a Short Text variable in the Text Generator?",
+      "gold_docs": [
+        "dify-docs__en__cloud__use-dify__build__text-generator"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0499,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 3,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "dify-docs__en__quick-start",
+        "dify-docs__en__cloud__use-dify__build__agent",
+        "dify-docs__en__self-host__use-dify__build__agent"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhatShouldIUse",
+      "category": "single_hop",
+      "question": "What should I use for providing multiple examples in OpenAPI 3.1.0?",
+      "gold_docs": [
+        "fastapi-docs__docs__en__docs__tutorial__schema-extra-example"
+      ],
+      "verdict": "none",
+      "bm25_top": 0.0347,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": null,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "fastapi-docs__docs__en__docs__advanced__additional-responses",
+        "fastapi-docs__docs__en__docs__advanced__path-operation-advanced-configuration",
+        "fastapi-docs__docs__en__docs__tutorial__bigger-applications"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhatShouldBeTested",
+      "category": "single_hop",
+      "question": "What should be tested after updating a user to ensure data correctness?",
+      "gold_docs": [
+        "node-sections__sections__testingandquality__test-five-outcomes"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.048,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 1,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "node-sections__sections__testingandquality__test-five-outcomes",
+        "sdp",
+        "ddd-hexagon-notes__readme"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhatParameterShouldI",
+      "category": "single_hop",
+      "question": "What parameter should I declare in my path operation function to use BackgroundTasks?",
+      "gold_docs": [
+        "fastapi-docs__docs__en__docs__tutorial__background-tasks"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0596,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 3,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "fastapi-docs__docs__en__docs__advanced__using-request-directly",
+        "fastapi-docs__docs__en__docs__advanced__security__oauth2-scopes",
+        "fastapi-docs__docs__en__docs__tutorial__dependencies__index"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-HowLongDoesA",
+      "category": "single_hop",
+      "question": "How long does a `difyctl` sign-in last, and how do you renew it?",
+      "gold_docs": [
+        "dify-docs__en__cli__manage-sign-in"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.066,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "dify-docs__en__cli__manage-sign-in",
+        "dify-docs__en__cli__scripts-and-ci",
+        "dify-docs__en__cli__reference__results-errors-and-exit-codes"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhatApiKeysShould",
+      "category": "single_hop",
+      "question": "What API keys should I copy and save after creating a project in Langfuse?",
+      "gold_docs": [
+        "dify-docs__en__self-host__use-dify__monitor__integrations__integrate-langfuse"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0661,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "dify-docs__en__self-host__use-dify__monitor__integrations__integrate-langfuse",
+        "dify-docs__en__cloud__use-dify__monitor__integrations__integrate-langfuse",
+        "dify-docs__en__self-host__use-dify__monitor__integrations__integrate-langfuse"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-CanYouPayWhile",
+      "category": "single_hop",
+      "question": "Can you pay while the burgers are being prepared?",
+      "gold_docs": [
+        "fastapi-docs__docs__en__docs__async"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.066,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "fastapi-docs__docs__en__docs__async",
+        "fastapi-docs__docs__en__docs__async",
+        "fastapi-docs__docs__en__docs__async"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhatHeadersAreRelated",
+      "category": "single_hop",
+      "question": "What headers are related to content encoding and language preferences in HTTP requests?",
+      "gold_docs": [
+        "rfc1945"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0418,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc1945",
+        "rfc9110",
+        "secret-knowledge"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhatIsTheMaximum",
+      "category": "single_hop",
+      "question": "What is the maximum file size for an embedded skill package?",
+      "gold_docs": [
+        "dify-docs__en__self-host__use-dify__build__new-agent__build"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0689,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 1,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "dify-docs__en__self-host__deploy__configuration__environments",
+        "dify-docs__en__self-host__use-dify__build__new-agent__build",
+        "dify-docs__en__self-host__deploy__configuration__environments"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-HowLongCanA",
+      "category": "single_hop",
+      "question": "How long can a negative result be cached according to the SOA RR in the additional section?",
+      "gold_docs": [
+        "rfc1034"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0615,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc1034",
+        "rfc1034",
+        "rfc6891"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-HowDoYouCompare",
+      "category": "single_hop",
+      "question": "How do you compare two JSON files using vimdiff?",
+      "gold_docs": [
+        "secret-knowledge"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0567,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 3,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "fastapi-docs__docs__en__docs__tutorial__request-files",
+        "fastapi-docs__docs__en__docs__tutorial__request-forms",
+        "fastapi-docs__docs__en__docs__tutorial__request-forms-and-files"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhatIsTheLimit",
+      "category": "single_hop",
+      "question": "What is the limit for token processing in Full Doc mode?",
+      "gold_docs": [
+        "dify-docs__en__self-host__use-dify__knowledge__create-knowledge__chunking-and-cleaning-text"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0528,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "dify-docs__en__self-host__use-dify__knowledge__create-knowledge__chunking-and-cleaning-text",
+        "dify-docs__en__cloud__use-dify__knowledge__create-knowledge__chunking-and-cleaning-text",
+        "lightrag-docs__docs__programingwithcore"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhatCommandIsUsed",
+      "category": "single_hop",
+      "question": "What command is used to initialize the chat model in Python?",
+      "gold_docs": [
+        "langchain"
+      ],
+      "verdict": "none",
+      "bm25_top": 0.0495,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": null,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "pageindex",
+        "lightrag-docs__docs__programingwithcore",
+        "lightrag-docs__docs__programingwithcore"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-HowDoIMark",
+      "category": "single_hop",
+      "question": "How do I mark a path operation as deprecated without removing it?",
+      "gold_docs": [
+        "fastapi-docs__docs__en__docs__tutorial__path-operation-configuration"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0763,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "fastapi-docs__docs__en__docs__tutorial__path-operation-configuration",
+        "fastapi-docs__docs__en__docs__tutorial__dependencies__index",
+        "fastapi-docs__docs__en__docs__advanced__path-operation-advanced-configuration"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhatHappensIfI",
+      "category": "single_hop",
+      "question": "What happens if I declare a response_class with application/json and a response_model in FastAPI?",
+      "gold_docs": [
+        "fastapi-docs__docs__en__docs__advanced__custom-response"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.072,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "fastapi-docs__docs__en__docs__advanced__custom-response",
+        "fastapi-docs__docs__en__docs__advanced__response-directly",
+        "fastapi-docs__docs__en__docs__advanced__custom-response"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhatDoesTheCustom",
+      "category": "single_hop",
+      "question": "What does the custom validator function check in the example?",
+      "gold_docs": [
+        "fastapi-docs__docs__en__docs__tutorial__query-params-str-validations"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.06,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "fastapi-docs__docs__en__docs__tutorial__query-params-str-validations",
+        "ddd-hexagon-notes__readme",
+        "fastapi-docs__docs__en__docs__tutorial__query-params-str-validations"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhatIsTheCommand",
+      "category": "single_hop",
+      "question": "What is the command to delete logs older than 30 days for a specific tenant?",
+      "gold_docs": [
+        "dify-docs__en__self-host__deploy__troubleshooting__storage-and-migration"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0568,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "dify-docs__en__self-host__deploy__troubleshooting__storage-and-migration",
+        "dify-docs__en__cloud__use-dify__monitor__logs",
+        "dify-docs__en__self-host__deploy__configuration__environments"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhatHappensIfAn",
+      "category": "single_hop",
+      "question": "What happens if an SVG with unresolvable length is encountered during rendering?",
+      "gold_docs": [
+        "lightrag-docs__docs__design__svgrasterizationbudget"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0351,
+      "dense_top": 0.0,
+      "bm25_hits": 47,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "lightrag-docs__docs__design__svgrasterizationbudget",
+        "rfc4271",
+        "node-sections__sections__errorhandling__usematurelogger"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhatHappensIfLocal",
+      "category": "single_hop",
+      "question": "What happens if local parsing fails in MinerU?",
+      "gold_docs": [
+        "mineru"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0616,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "mineru",
+        "lightrag-docs__docs__explorelightrag",
+        "mineru"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhatShouldAnOrigin",
+      "category": "single_hop",
+      "question": "What should an origin server do if the Last-Modified date is in the future?",
+      "gold_docs": [
+        "rfc1945"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0863,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 1,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc9110",
+        "rfc1945",
+        "rfc9110"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-HowCanISign",
+      "category": "single_hop",
+      "question": "How can I sign in with my organization's identity provider on Dify Enterprise?",
+      "gold_docs": [
+        "dify-docs__en__cloud__use-dify__workspace__personal-account-management"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0596,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "dify-docs__en__cloud__use-dify__workspace__personal-account-management",
+        "system-design-notes__readme",
+        "dify-docs__en__self-host__use-dify__workspace__team-members-management"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-HowDoesTheSlack",
+      "category": "single_hop",
+      "question": "How does the Slack Bot plugin send the response to Slack users after processing the message?",
+      "gold_docs": [
+        "dify-docs__en__develop-plugin__dev-guides-and-walkthroughs__develop-a-slack-bot-plugin"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0607,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "dify-docs__en__develop-plugin__dev-guides-and-walkthroughs__develop-a-slack-bot-plugin",
+        "dify-docs__en__develop-plugin__dev-guides-and-walkthroughs__develop-a-slack-bot-plugin",
+        "rfc3412"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhatIsTheRequirement",
+      "category": "single_hop",
+      "question": "What is the requirement for using the multiple object tracker in the given document?",
+      "gold_docs": [
+        "pbl"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0486,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 6,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc3411",
+        "rfc8200",
+        "node-sections__sections__errorhandling__useonlythebuiltinerror"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhatCommandGeneratesThe",
+      "category": "single_hop",
+      "question": "What command generates the token for the agent's local sandbox?",
+      "gold_docs": [
+        "dify-docs__en__self-host__deploy__quick-start__docker-compose"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0652,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "dify-docs__en__self-host__deploy__quick-start__docker-compose",
+        "dify-docs__en__self-host__deploy__configuration__environments",
+        "dify-docs__en__self-host__deploy__configuration__environments"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-HowCanNodeJs",
+      "category": "single_hop",
+      "question": "How can Node.js handle many clients efficiently without blocking the event loop?",
+      "gold_docs": [
+        "node-sections__sections__performance__block-loop"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0337,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "node-sections__sections__performance__block-loop",
+        "fastapi-docs__docs__en__docs__advanced__stream-data",
+        "node-sections__sections__performance__block-loop"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhatHappensIfVite",
+      "category": "single_hop",
+      "question": "What happens if `VITE_DEV_API_PREFIX` is left empty during local development?",
+      "gold_docs": [
+        "lightrag-docs__docs__multisitedeployment"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0609,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "lightrag-docs__docs__multisitedeployment",
+        "lightrag-docs__docs__multisitedeployment",
+        "lightrag-docs__docs__multisitedeployment"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhatErrorCodeDoes",
+      "category": "single_hop",
+      "question": "What error code does Dify return for an invalid authorization header format?",
+      "gold_docs": [
+        "dify-docs__en__cloud__use-dify__knowledge__external-knowledge-api"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0733,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "dify-docs__en__cloud__use-dify__knowledge__external-knowledge-api",
+        "dify-docs__en__self-host__use-dify__knowledge__external-knowledge-api",
+        "rfc6749"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhatFilesDoesNpm",
+      "category": "single_hop",
+      "question": "What files does npm publish include by default when running npm publish?",
+      "gold_docs": [
+        "node-sections__sections__security__avoid_publishing_secrets"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0549,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "node-sections__sections__security__avoid_publishing_secrets",
+        "fastapi-docs__docs__en__docs__how-to__custom-docs-ui-assets",
+        "fastapi-docs__docs__en__docs__advanced__request-body-limits"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhatIsTheDefault",
+      "category": "single_hop",
+      "question": "What is the default status code used by RedirectResponse when not specified?",
+      "gold_docs": [
+        "fastapi-docs__docs__en__docs__advanced__custom-response"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0633,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 1,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc9110",
+        "fastapi-docs__docs__en__docs__advanced__custom-response",
+        "fastapi-docs__docs__en__docs__advanced__custom-response"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhatAreSomePractical",
+      "category": "single_hop",
+      "question": "What are some practical applications of splay trees?",
+      "gold_docs": [
+        "ciu"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0406,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 1,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "ciu",
+        "professional-programming",
+        "crewai"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhatRegistryShouldIana",
+      "category": "single_hop",
+      "question": "What registry should IANA create according to this document?",
+      "gold_docs": [
+        "rfc3168"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0754,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc3168",
+        "rfc6891",
+        "rfc6891"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhichAlgorithmShouldI",
+      "category": "single_hop",
+      "question": "Which algorithm should I use for password hashing if FIPS compliance is required?",
+      "gold_docs": [
+        "node-sections__sections__security__userpasswords"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0464,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 2,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "fastapi-docs__docs__en__docs__tutorial__security__oauth2-jwt",
+        "fastapi-docs__docs__en__docs__tutorial__security__oauth2-jwt",
+        "node-sections__sections__security__userpasswords"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhatIsTheStructure",
+      "category": "single_hop",
+      "question": "What is the structure of a PageIndex tree in the VectifyAI Indexer?",
+      "gold_docs": [
+        "pageindex"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0491,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "pageindex",
+        "pageindex",
+        "pageindex"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhatIsTheMaximum",
+      "category": "single_hop",
+      "question": "What is the maximum length for a text field display name?",
+      "gold_docs": [
+        "dify-docs__en__cloud__use-dify__knowledge__knowledge-pipeline__knowledge-pipeline-orchestration"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0637,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 1,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "dify-docs__en__self-host__use-dify__knowledge__knowledge-pipeline__knowledge-pipeline-orchestration",
+        "dify-docs__en__cloud__use-dify__knowledge__knowledge-pipeline__knowledge-pipeline-orchestration",
+        "dify-docs__en__self-host__deploy__configuration__environments"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhatIsTheRecommended",
+      "category": "single_hop",
+      "question": "What is the recommended maximum Node process RAM to ensure a healthy state?",
+      "gold_docs": [
+        "node-sections__sections__errorhandling__monitoring"
+      ],
+      "verdict": "none",
+      "bm25_top": 0.0323,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": null,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "node-sections__sections__errorhandling__catchunhandledpromiserejection",
+        "dify-docs__en__cloud__use-dify__nodes__loop",
+        "node-sections__sections__docker__memory-limit"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-SH-WhatHappensIfGemini",
+      "category": "single_hop",
+      "question": "What happens if `GEMINI_EMBEDDING_TASK_TYPE` is set for semantic similarity tasks?",
+      "gold_docs": [
+        "lightrag-docs__docs__llmprovideroptions"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0523,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "lightrag-docs__docs__llmprovideroptions",
+        "lightrag-docs__docs__asymmetricembedding",
+        "lightrag-docs__docs__asymmetricembedding"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-UN-OOD-02",
+      "category": "unanswerable",
+      "question": "How does CRISPR-Cas9 repair double-strand breaks?",
+      "gold_docs": [],
+      "verdict": "weak",
+      "bm25_top": 0.0252,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": null,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "lightrag-docs__docs__design__latexescaperepaircontract",
+        "lightrag-docs__docs__design__latexescaperepaircontract",
+        "lightrag-docs__docs__design__latexescaperepaircontract"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-UN-OOD-03",
+      "category": "unanswerable",
+      "question": "What is the settlement cycle for US Treasury bonds?",
+      "gold_docs": [],
+      "verdict": "weak",
+      "bm25_top": 0.0243,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": null,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "system-design-notes__readme",
+        "rfc3550",
+        "rfc1945"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-UN-OOD-04",
+      "category": "unanswerable",
+      "question": "What is the statute of limitations for patent infringement in Germany?",
+      "gold_docs": [],
+      "verdict": "weak",
+      "bm25_top": 0.0173,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 1,
+      "gold_rank_bm25": null,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "graphrag",
+        "rfc3022",
+        "rfc1058"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-UN-OOD-05",
+      "category": "unanswerable",
+      "question": "What is the boiling point of mercury at sea level?",
+      "gold_docs": [],
+      "verdict": "weak",
+      "bm25_top": 0.0303,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": null,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc2328",
+        "rfc2328",
+        "rfc2330"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-UN-OOD-06",
+      "category": "unanswerable",
+      "question": "Who signed the Treaty of Westphalia on behalf of France?",
+      "gold_docs": [],
+      "verdict": "weak",
+      "bm25_top": 0.0173,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": null,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc8446",
+        "dify-docs__en__develop-plugin__publishing__standards__third-party-signature-verification",
+        "rfc8446"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-UN-OOD-07",
+      "category": "unanswerable",
+      "question": "How many players are on a rugby league team?",
+      "gold_docs": [],
+      "verdict": "weak",
+      "bm25_top": 0.0243,
+      "dense_top": 0.0,
+      "bm25_hits": 5,
+      "dense_hits": 0,
+      "noise_in_top10": 1,
+      "gold_rank_bm25": null,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "secret-knowledge",
+        "awesome-ai-agents",
+        "secret-knowledge"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-UN-OOD-08",
+      "category": "unanswerable",
+      "question": "What is the standard dosage of amoxicillin for children?",
+      "gold_docs": [],
+      "verdict": "weak",
+      "bm25_top": 0.0236,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": null,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "fastapi-docs__docs__en__docs__index",
+        "fastapi",
+        "rfc2330"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-UN-OOD-09",
+      "category": "unanswerable",
+      "question": "What is the Richter magnitude scale formula for seismic energy?",
+      "gold_docs": [],
+      "verdict": "weak",
+      "bm25_top": 0.0101,
+      "dense_top": 0.0,
+      "bm25_hits": 7,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": null,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "lightrag-docs__docs__design__vectorspaceprovenance",
+        "lightrag-docs__docs__fileprocessingpipeline",
+        "lightrag-docs__docs__lightrag-api-server"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-UN-OOD-10",
+      "category": "unanswerable",
+      "question": "How long does it take for a mango tree to bear fruit?",
+      "gold_docs": [],
+      "verdict": "weak",
+      "bm25_top": 0.0228,
+      "dense_top": 0.0,
+      "bm25_hits": 2,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": null,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "eng-practices-docs__review__developer__cl-descriptions",
+        "eng-practices-docs__review__developer__cl-descriptions"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-UN-OOD-11",
+      "category": "unanswerable",
+      "question": "What is the standard tuning of a ukulele?",
+      "gold_docs": [],
+      "verdict": "weak",
+      "bm25_top": 0.0314,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": null,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "fastapi-docs__docs__en__docs__index",
+        "fastapi",
+        "rfc2330"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-UN-OOD-12",
+      "category": "unanswerable",
+      "question": "How many tones does Cantonese have?",
+      "gold_docs": [],
+      "verdict": "weak",
+      "bm25_top": 0.0423,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": null,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "fastapi-docs__docs__en__docs__history-design-future",
+        "fastapi-docs__docs__en__docs__tutorial__security__oauth2-jwt",
+        "fastapi-docs__docs__en__docs__alternatives"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-UN-OOD-13",
+      "category": "unanswerable",
+      "question": "What is the melting point of tungsten carbide?",
+      "gold_docs": [],
+      "verdict": "weak",
+      "bm25_top": 0.0238,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": null,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc2328",
+        "rfc2328",
+        "rfc2328"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-UN-OOD-14",
+      "category": "unanswerable",
+      "question": "What is the maximum speed limit on German autobahns?",
+      "gold_docs": [],
+      "verdict": "weak",
+      "bm25_top": 0.0409,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": null,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "lightrag",
+        "rfc9000",
+        "dify-docs__en__self-host__deploy__configuration__environments"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-UN-FP-RFC",
+      "category": "unanswerable",
+      "question": "What does RFC 9999 specify about TCP connection migration?",
+      "gold_docs": [],
+      "verdict": "weak",
+      "bm25_top": 0.0138,
+      "dense_top": 0.0,
+      "bm25_hits": 8,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": null,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "fastapi-docs__docs__en__docs__advanced__behind-a-proxy",
+        "fastapi-docs__docs__en__docs__advanced__behind-a-proxy",
+        "rfc9110"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-UN-FP-",
+      "category": "unanswerable",
+      "question": "How does the HTTP/3 QuickReset frame terminate a stream?",
+      "gold_docs": [],
+      "verdict": "weak",
+      "bm25_top": 0.0538,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": null,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc9113",
+        "rfc9000",
+        "rfc9000"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-UN-FP-",
+      "category": "unanswerable",
+      "question": "What does the pgvector extension's vector_distance_l2() function return?",
+      "gold_docs": [],
+      "verdict": "weak",
+      "bm25_top": 0.0573,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": null,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "pgvector",
+        "pgvector",
+        "pgvector"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-UN-FP-",
+      "category": "unanswerable",
+      "question": "What is the default value of RERANK_CACHE_TTL_SECONDS in LightRAG?",
+      "gold_docs": [],
+      "verdict": "weak",
+      "bm25_top": 0.0573,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": null,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "lightrag-docs__docs__lightrag-api-server",
+        "lightrag-docs__docs__programingwithcore",
+        "lightrag-docs__docs__programingwithcore"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-UN-FP-",
+      "category": "unanswerable",
+      "question": "How does LangGraph's speculative branch prefetching reduce token cost?",
+      "gold_docs": [],
+      "verdict": "weak",
+      "bm25_top": 0.0087,
+      "dense_top": 0.0,
+      "bm25_hits": 1,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": null,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "vllm"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-UN-FP-HTTP",
+      "category": "unanswerable",
+      "question": "What does the X-RAG-Confidence response header indicate in RAGFlow?",
+      "gold_docs": [],
+      "verdict": "weak",
+      "bm25_top": 0.0401,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": null,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc9110",
+        "ragflow",
+        "rfc9110"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-UN-FP-",
+      "category": "unanswerable",
+      "question": "How does the Hybrid-HNSW-IVF++ index reduce recall loss in pgvector?",
+      "gold_docs": [],
+      "verdict": "weak",
+      "bm25_top": 0.0392,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": null,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "pgvector",
+        "pgvector",
+        "pgvector"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-UN-FP-",
+      "category": "unanswerable",
+      "question": "What does the `lightrag-verify-graph` command validate in LightRAG?",
+      "gold_docs": [],
+      "verdict": "weak",
+      "bm25_top": 0.0533,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": null,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "lightrag-docs__docs__programingwithcore",
+        "lightrag",
+        "lightrag-docs__docs__mcpserver"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-UN-FP-",
+      "category": "unanswerable",
+      "question": "How does TLS 1.4 change the key schedule compared with TLS 1.3?",
+      "gold_docs": [],
+      "verdict": "weak",
+      "bm25_top": 0.0334,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": null,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc8448",
+        "rfc9113",
+        "rfc8448"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-UN-FP-",
+      "category": "unanswerable",
+      "question": "What is the default value of the `retrieval.auto_tune` option in Dify?",
+      "gold_docs": [],
+      "verdict": "weak",
+      "bm25_top": 0.0528,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": null,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "dify-docs__en__cloud__use-dify__knowledge__integrate-knowledge-within-application",
+        "dify-docs__en__self-host__use-dify__knowledge__integrate-knowledge-within-application",
+        "dify-docs__en__api-reference__guides__human-input-flow"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-UN-MP-",
+      "category": "unanswerable",
+      "question": "What is the recommended socket read timeout for an SNMP manager in milliseconds?",
+      "gold_docs": [],
+      "verdict": "weak",
+      "bm25_top": 0.0319,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": null,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc3418",
+        "rfc3418",
+        "rfc3418"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-UN-MP-",
+      "category": "unanswerable",
+      "question": "What is the maximum number of concurrent HNSW builds recommended by pgvector?",
+      "gold_docs": [],
+      "verdict": "weak",
+      "bm25_top": 0.0391,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": null,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc9113",
+        "lightrag-docs__docs__programingwithcore",
+        "rfc9113"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-UN-MP-",
+      "category": "unanswerable",
+      "question": "What is the exact row limit of the default SQLite backend in LightRAG?",
+      "gold_docs": [],
+      "verdict": "weak",
+      "bm25_top": 0.0521,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": null,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "lightrag-docs__docs__fileprocessingpipeline",
+        "lightrag-docs__docs__lightrag-api-server",
+        "lightrag-docs__docs__design__configurationstoragecontract"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-UN-MP-",
+      "category": "unanswerable",
+      "question": "What rerank score threshold does Dify recommend for refusing to answer?",
+      "gold_docs": [],
+      "verdict": "weak",
+      "bm25_top": 0.0456,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": null,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "dify-docs__en__cloud__use-dify__knowledge-base__test-and-tune",
+        "dify-docs__en__cloud__use-dify__nodes__knowledge-retrieval-v2",
+        "dify-docs__en__self-host__use-dify__build__text-generator"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-UN-MP-",
+      "category": "unanswerable",
+      "question": "How much RAM does RAGFlow require per million indexed chunks?",
+      "gold_docs": [],
+      "verdict": "weak",
+      "bm25_top": 0.0287,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": null,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "ragflow",
+        "system-design-notes__readme",
+        "system-design-notes__readme"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-UN-MP-SLA",
+      "category": "unanswerable",
+      "question": "What is the guaranteed p99 retrieval latency SLA for pgvector on HNSW?",
+      "gold_docs": [],
+      "verdict": "weak",
+      "bm25_top": 0.0152,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": null,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "lightrag-docs__docs__design__vectorspaceprovenance",
+        "node-sections__sections__performance__block-loop",
+        "rfc8448"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-VER-rfc2581",
+      "category": "version_conflict",
+      "question": "Which RFC does RFC5681 replace according to the header information?",
+      "gold_docs": [
+        "rfc5681",
+        "rfc2581"
+      ],
+      "verdict": "weak",
+      "bm25_top": 0.0474,
+      "dense_top": 0.0,
+      "bm25_hits": 12,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 11,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc9000",
+        "rfc9293",
+        "rfc7323"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-VER-rfc2616",
+      "category": "version_conflict",
+      "question": "What RFC does RFC7230 replace according to the header information?",
+      "gold_docs": [
+        "rfc7230",
+        "rfc2616"
+      ],
+      "verdict": "none",
+      "bm25_top": 0.0517,
+      "dense_top": 0.0,
+      "bm25_hits": 17,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": null,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc9112",
+        "rfc9110",
+        "rfc8441"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-VER-rfc5246",
+      "category": "version_conflict",
+      "question": "What RFC does RFC8446 replace in terms of TLS protocol version 1.3?",
+      "gold_docs": [
+        "rfc8446",
+        "rfc5246"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0494,
+      "dense_top": 0.0,
+      "bm25_hits": 50,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 7,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc9000",
+        "rfc9110",
+        "rfc9113"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-VER-rfc7230",
+      "category": "version_conflict",
+      "question": "Which RFC does RFC9110 replace regarding HTTP semantics?",
+      "gold_docs": [
+        "rfc9110",
+        "rfc7230"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0632,
+      "dense_top": 0.0,
+      "bm25_hits": 6,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 4,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc9113",
+        "rfc9112",
+        "rfc9111"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-VER-rfc7231",
+      "category": "version_conflict",
+      "question": "Which document does RFC9110 replace, and what is the new authoritative specification for HTTP semantics?",
+      "gold_docs": [
+        "rfc9110",
+        "rfc7231"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0499,
+      "dense_top": 0.0,
+      "bm25_hits": 6,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 4,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc9112",
+        "rfc9113",
+        "rfc9111"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-VER-rfc7232",
+      "category": "version_conflict",
+      "question": "Which document does RFC9110 replace in terms of HTTP semantics?",
+      "gold_docs": [
+        "rfc9110",
+        "rfc7232"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0542,
+      "dense_top": 0.0,
+      "bm25_hits": 6,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 4,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc9113",
+        "rfc9112",
+        "rfc9111"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-VER-rfc7234",
+      "category": "version_conflict",
+      "question": "What document does RFC9111 replace according to the excerpt?",
+      "gold_docs": [
+        "rfc9111",
+        "rfc7234"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0459,
+      "dense_top": 0.0,
+      "bm25_hits": 4,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 3,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc9110",
+        "rfc9112",
+        "rfc9113"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-VER-rfc7540",
+      "category": "version_conflict",
+      "question": "What RFC does RFC9113 replace according to the header information?",
+      "gold_docs": [
+        "rfc9113",
+        "rfc7540"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0461,
+      "dense_top": 0.0,
+      "bm25_hits": 2,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 1,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc9110",
+        "rfc9113"
+      ],
+      "dense_top_docs": []
+    },
+    {
+      "qid": "Q-VER-rfc793",
+      "category": "version_conflict",
+      "question": "Which RFC does RFC9293 replace according to the header information?",
+      "gold_docs": [
+        "rfc9293",
+        "rfc793"
+      ],
+      "verdict": "grounded",
+      "bm25_top": 0.0346,
+      "dense_top": 0.0,
+      "bm25_hits": 4,
+      "dense_hits": 0,
+      "noise_in_top10": 0,
+      "gold_rank_bm25": 0,
+      "gold_rank_dense": null,
+      "bm25_top_docs": [
+        "rfc9293",
+        "rfc9293",
+        "rfc9293"
+      ],
+      "dense_top_docs": []
+    }
+  ]
+}

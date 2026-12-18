@@ -1,0 +1,39 @@
+# ============================================================
+# 模型单价表（人民币 / 每 100 万 token）
+# 单位：CNY per 1M tokens
+#
+# ⚠️ 这些是估算价，签约/上线前必须按服务商官网最新价目表核对。
+#    核对后请把 verified 改为 true，评测报告才会被 runner 视为「成本口径可信」。
+#    面试官问「你这个 0.011 元是怎么算的」，你要能当场指出这张表。
+# ============================================================
+currency: CNY
+verified: false
+
+llm:
+  # 生成主力模型
+  deepseek-chat:
+    input_per_1m: 2.0
+    output_per_1m: 8.0
+  deepseek-reasoner:
+    input_per_1m: 4.0
+    output_per_1m: 16.0
+  # 路由 / 查询改写用的小模型
+  Qwen/Qwen2.5-7B-Instruct:
+    input_per_1m: 0.35
+    output_per_1m: 0.35
+  Qwen/Qwen2.5-14B-Instruct:
+    input_per_1m: 1.0
+    output_per_1m: 1.0
+
+embedding:
+  BAAI/bge-m3:
+    input_per_1m: 0.5
+  # 本地私有部署时按 0 计（只算了电费），需要时填 0.0 并在报告里注明
+  local/bge-m3:
+    input_per_1m: 0.0
+
+rerank:
+  BAAI/bge-reranker-v2-m3:
+    input_per_1m: 0.2
+  local/bge-reranker-v2-m3:
+    input_per_1m: 0.0

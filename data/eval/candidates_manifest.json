@@ -1,0 +1,24 @@
+{
+  "counts": {
+    "homonym": 40,
+    "multi_hop": 47,
+    "version_conflict": 9,
+    "single_hop": 70,
+    "unanswerable": 29
+  },
+  "quota": {
+    "single_hop": 70,
+    "multi_hop": 50,
+    "homonym": 40,
+    "version_conflict": 9,
+    "unanswerable": 30
+  },
+  "total": 195,
+  "gaps": {
+    "single_hop": 0,
+    "multi_hop": 3,
+    "homonym": 0,
+    "version_conflict": 0,
+    "unanswerable": 1
+  }
+}

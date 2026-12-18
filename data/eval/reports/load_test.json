@@ -1,0 +1,20 @@
+{
+  "target": "http://127.0.0.1:8000",
+  "config": "e0_baseline",
+  "offline": true,
+  "concurrency": 50,
+  "requests": 100,
+  "completed": 100,
+  "errors": 0,
+  "error_rate": 0.0,
+  "wall_seconds": 33.35,
+  "rps": 3.0,
+  "latency_s": {
+    "mean": 12.168,
+    "p50": 11.934,
+    "p95": 16.976,
+    "p99": 17.687,
+    "max": 20.027
+  },
+  "error_samples": []
+}

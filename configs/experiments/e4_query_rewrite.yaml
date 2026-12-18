@@ -1,0 +1,55 @@
+# E4 · 唯一新增变量：查询改写 + 多查询扩展
+# 风险提醒：改写容易把 RFC 编号 / API 名改丢，必须在 badcase 里重点盯精确标识符类问题。
+name: e4_query_rewrite
+description: 在 E3 基础上加查询改写与多查询扩展
+
+corpus:
+  chunk_strategy: parent_child
+  parent_child:
+    parent_size: 1024
+    child_size: 256
+    child_overlap: 32
+
+retrieval:
+  mode: hybrid_rrf
+  dense_top_k: 20
+  bm25_top_k: 20
+  rrf_k: 60
+  candidate_top_k: 20
+
+rerank:
+  enabled: true
+  provider: bge
+  model: BAAI/bge-reranker-v2-m3
+  top_n: 5
+
+router:
+  enabled: false
+
+rewrite:
+  enabled: true
+  max_queries: 3
+  model: Qwen/Qwen2.5-7B-Instruct
+  temperature: 0.0
+
+context:
+  max_tokens: 3500
+  dedup_parent: true
+  annotate_version_status: false
+
+generation:
+  model: deepseek-chat
+  temperature: 0.0
+  max_tokens: 900
+
+verification:
+  strict_citation_check: true
+  retry_on_invalid_citation: 1
+
+gate:
+  enable_refusal_gate: true
+  rerank_threshold: 0.35
+
+eval:
+  repeats: 3
+  fail_on_regression: true

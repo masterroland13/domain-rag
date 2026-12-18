@@ -1,0 +1,52 @@
+# E3 · 唯一新增变量：Cross-Encoder 重排 + 基于重排分数的拒答门控
+# 阈值 0.35 为初始值，S6 必须用 170 可答 + 30 应拒答样本扫 ROC 曲线后定稿。
+name: e3_rerank
+description: bge-reranker-v2-m3 重排（20→5）+ 拒答门控
+
+corpus:
+  chunk_strategy: parent_child
+  parent_child:
+    parent_size: 1024
+    child_size: 256
+    child_overlap: 32
+
+retrieval:
+  mode: hybrid_rrf
+  dense_top_k: 20
+  bm25_top_k: 20
+  rrf_k: 60
+  candidate_top_k: 20
+
+rerank:
+  enabled: true
+  provider: bge
+  model: BAAI/bge-reranker-v2-m3
+  top_n: 5
+
+router:
+  enabled: false
+
+rewrite:
+  enabled: false
+
+context:
+  max_tokens: 3500
+  dedup_parent: true
+  annotate_version_status: false
+
+generation:
+  model: deepseek-chat
+  temperature: 0.0
+  max_tokens: 900
+
+verification:
+  strict_citation_check: true
+  retry_on_invalid_citation: 1
+
+gate:
+  enable_refusal_gate: true
+  rerank_threshold: 0.35
+
+eval:
+  repeats: 3
+  fail_on_regression: true

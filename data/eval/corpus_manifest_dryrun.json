@@ -1,0 +1,28 @@
+{
+  "strategy": "fixed_512",
+  "dry_run": true,
+  "domains": {
+    "ai": {
+      "docs": 541,
+      "chars": 5109927,
+      "parents": 3108,
+      "children": 3108
+    },
+    "se": {
+      "docs": 122,
+      "chars": 1926428,
+      "parents": 1147,
+      "children": 1147
+    },
+    "network": {
+      "docs": 60,
+      "chars": 7683224,
+      "parents": 4376,
+      "children": 4376
+    }
+  },
+  "chunks": 8631,
+  "est_tokens": 4031111,
+  "est_cost_rmb": 2.015556,
+  "failures": []
+}

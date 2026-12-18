@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>domain-rag · 评测集标注</title>
+<style>
+  :root {
+    --bg:#fff; --panel:#f7f8fa; --line:#e3e6ec; --text:#16202e; --muted:#6b7686;
+    --accent:#1f5c3a; --accent-soft:#e8f2ec; --warn:#b03a1f; --warn-soft:#fdeceb;
+    --hint:#f6e7b4; --focus:#ffe08a; --mono:ui-monospace,"Cascadia Code",Consolas,monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font:14px/1.6 -apple-system,"Microsoft YaHei","Segoe UI",sans-serif;color:var(--text);
+       background:var(--bg);height:100vh;display:flex;flex-direction:column}
+  header{display:flex;align-items:center;gap:14px;padding:9px 16px;border-bottom:1px solid var(--line);flex:none}
+  header h1{font-size:15px;font-weight:600}
+  .scope{display:flex;gap:4px}
+  .scope button{font-size:12.5px;padding:3px 11px;border-radius:13px;border:1px solid var(--line);
+                background:#fff;color:var(--muted);cursor:pointer}
+  .scope button.active{background:var(--accent-soft);border-color:#cfe3d8;color:var(--accent);font-weight:600}
+  header .meta{color:var(--muted);font-size:12px}
+  header .spacer{flex:1}
+  kbd{font-family:var(--mono);font-size:10.5px;background:#eef1f5;border:1px solid #d8dee7;
+      border-bottom-width:2px;border-radius:4px;padding:0 4px;color:#43506a}
+  main{flex:1;display:grid;grid-template-columns:250px 1fr 372px;min-height:0}
+  aside.list{border-right:1px solid var(--line);overflow:auto;padding:8px}
+  aside.list h2{font-size:11.5px;color:var(--muted);font-weight:600;margin:9px 6px 5px;letter-spacing:.4px}
+  .item{padding:7px 9px;border-radius:6px;cursor:pointer;margin-bottom:3px;border:1px solid transparent}
+  .item:hover{background:var(--panel)}
+  .item.active{background:var(--accent-soft);border-color:#cfe3d8}
+  .item.done{border-left:3px solid var(--accent)}
+  .item .q{font-size:12.5px;line-height:1.45}
+  .item .tag{font-size:11px;color:var(--muted);display:flex;gap:6px;align-items:center}
+  .badge{background:#fff;border:1px solid var(--line);border-radius:9px;padding:0 6px;font-size:10.5px}
+  .badge.full{background:var(--accent-soft);border-color:#cfe3d8;color:var(--accent)}
+  .badge.refuse{background:var(--warn-soft);border-color:#f3d0cb;color:var(--warn)}
+  section.doc{display:flex;flex-direction:column;min-width:0;border-right:1px solid var(--line)}
+  .docbar{display:flex;flex-direction:column;gap:6px;padding:8px 10px;border-bottom:1px solid var(--line);flex:none}
+  .tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px}
+  .tab{padding:3px 10px;border:1px solid var(--line);border-radius:13px;font-size:12px;background:#fff;
+       cursor:pointer;color:var(--muted);white-space:nowrap;display:flex;align-items:center;gap:5px;max-width:340px}
+  .tab.active{background:var(--accent-soft);border-color:#cfe3d8;color:var(--accent);font-weight:600}
+  .tab .dep{color:var(--warn);font-size:10.5px}
+  .row2{display:flex;gap:6px;align-items:center}
+  .search{display:flex;gap:6px;flex:1}
+  .search input{flex:1;padding:5px 9px;border:1px solid var(--line);border-radius:6px;font:inherit;font-size:12.5px}
+  .search button{padding:5px 11px;border:1px solid var(--line);border-radius:6px;background:#fff;cursor:pointer;font-size:12.5px}
+  .toggle{font-size:12px;padding:4px 10px;border-radius:6px;border:1px solid var(--line);background:#fff;
+          cursor:pointer;color:var(--muted);white-space:nowrap}
+  .toggle.on{background:var(--accent-soft);border-color:#cfe3d8;color:var(--accent);font-weight:600}
+  .results{max-height:132px;overflow:auto;border:1px solid var(--line);border-radius:6px;display:none}
+  .results.show{display:block}
+  .result{padding:5px 9px;font-size:12px;cursor:pointer;border-bottom:1px solid #f1f2f4}
+  .result:hover{background:var(--panel)}
+  .result .did{font-family:var(--mono);font-size:11px;color:var(--muted)}
+  .docbody{flex:1;overflow:auto;padding:12px 16px;scroll-behavior:smooth}
+  #doctext{font-family:var(--mono);font-size:12.5px;line-height:1.8;white-space:pre-wrap;
+           word-break:break-word;user-select:text}
+  #doctext ::selection{background:#cfe3d8}
+  mark.term{background:var(--hint);border-radius:2px;padding:0 1px}
+  mark.focus{background:var(--focus);outline:2px solid #e8b930;border-radius:3px;padding:1px 2px}
+  .trunc-note{color:var(--muted);font-size:12px;padding:6px 0}
+  aside.side{display:flex;flex-direction:column;min-height:0}
+  .side-inner{padding:11px 13px;overflow:auto;flex:1}
+  .qcard{background:var(--panel);border-radius:8px;padding:9px 11px;margin-bottom:10px}
+  .qcard .label{font-size:11px;color:var(--muted);letter-spacing:.4px}
+  .qcard .question{font-size:13.5px;font-weight:600;margin:3px 0 6px;line-height:1.5}
+  .qcard .sense{font-size:12.5px;color:#3c4759}
+  .qcard .sense b{color:var(--accent)}
+  .qcard .en{font-size:11.5px;color:var(--muted);margin-top:6px;font-family:var(--mono);
+             border-top:1px dashed var(--line);padding-top:5px}
+  .sec{display:flex;align-items:center;gap:6px;margin:12px 0 6px}
+  .sec h3{font-size:11.5px;color:var(--muted);font-weight:600;letter-spacing:.4px}
+  .sec .n{font-size:10.5px;color:var(--muted)}
+  .sec .spacer{flex:1}
+  .sug{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin-bottom:6px;background:#fff;
+       position:relative;transition:border-color .12s,box-shadow .12s}
+  .sug:hover{border-color:#bcd3c6;box-shadow:0 1px 6px rgba(31,92,58,.07)}
+  .sug .top{display:flex;gap:6px;align-items:center;font-size:10.5px;color:var(--muted);margin-bottom:4px}
+  .sug .src{padding:0 6px;border-radius:8px;background:var(--accent-soft);color:var(--accent);font-weight:600}
+  .sug .src.dim{background:#eef1f5;color:var(--muted)}
+  .sug .txt{font-size:12.5px;line-height:1.6;color:#22303f;max-height:108px;overflow:hidden}
+  .sug .txt mark{background:var(--hint);border-radius:2px}
+  .sug .act{display:flex;gap:6px;margin-top:6px}
+  .sug button{font-size:11.5px;padding:3px 9px;border-radius:5px}
+  .sug button.adopt{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
+  .sug button.locate{border-color:var(--line);color:var(--muted);background:#fff}
+  .sug .kbdhint{position:absolute;right:8px;top:7px}
+  .ev{border:1px solid #cfe3d8;background:var(--accent-soft);border-radius:7px;padding:7px 9px;
+      font-size:12px;margin-bottom:5px;display:flex;gap:8px;align-items:flex-start}
+  .ev .body{flex:1;min-width:0}
+  .ev .span{font-family:var(--mono);font-size:10.5px;color:var(--accent)}
+  .ev .txt{margin-top:2px;word-break:break-word}
+  .ev .del{border:none;background:transparent;color:var(--muted);cursor:pointer;font-size:14px;padding:0 2px}
+  .ev .del:hover{color:var(--warn)}
+  .selbox{border:1px dashed var(--line);border-radius:8px;padding:8px 10px;font-size:12.5px;
+          color:var(--muted);min-height:56px;margin-bottom:8px;background:#fff}
+  .selbox.has{border-style:solid;border-color:#cfe3d8;color:var(--text);background:var(--accent-soft)}
+  .selbox .span{font-family:var(--mono);font-size:11.5px;color:var(--accent)}
+  .field{margin-bottom:9px}
+  .field label{display:block;font-size:11.5px;color:var(--muted);margin-bottom:3px}
+  .field input,.field textarea,.field select{width:100%;padding:6px 8px;border:1px solid var(--line);
+      border-radius:6px;font:inherit;font-size:12.5px;background:#fff;color:var(--text)}
+  .field textarea{resize:vertical;min-height:46px}
+  .hintline{font-size:11.5px;color:var(--muted);margin-top:3px;line-height:1.45}
+  .hintline.warn{color:var(--warn)}
+  .actions{display:flex;gap:6px;padding:9px 13px;border-top:1px solid var(--line);flex:none;flex-wrap:wrap}
+  button{font:inherit;font-size:12.5px;padding:6px 12px;border-radius:6px;cursor:pointer;
+         border:1px solid var(--line);background:#fff;color:var(--text)}
+  button.primary{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
+  button.danger{color:var(--warn);border-color:#f3d0cb}
+  button.wide{width:100%}
+  button:disabled{opacity:.45;cursor:not-allowed}
+  .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#16202e;color:#fff;
+         padding:9px 16px;border-radius:8px;font-size:13px;opacity:0;transition:opacity .2s;
+         pointer-events:none;max-width:70vw;z-index:20}
+  .toast.show{opacity:.95}
+  .toast.err{background:var(--warn)}
+  .done{padding:22px;color:var(--muted);text-align:center;font-size:13px}
+</style>
+</head>
+<body>
+<header>
+  <h1>评测集标注</h1>
+  <div class="scope">
+    <button id="scope-pending" class="active">待标注</button>
+    <button id="scope-done">已完成</button>
+  </div>
+  <span class="meta" id="progress">加载中…</span>
+  <span class="spacer"></span>
+  <span class="meta">
+    <kbd>1</kbd>–<kbd>5</kbd> 采用建议 · <kbd>Enter</kbd> 保存 · <kbd>R</kbd> 拒答 · <kbd>S</kbd> 跳过
+  </span>
+</header>
+
+<main>
+  <aside class="list"><div id="list"></div></aside>
+
+  <section class="doc">
+    <div class="docbar">
+      <div class="tabs" id="tabs"></div>
+      <div class="row2">
+        <div class="search">
+          <input id="search-q" placeholder="全库搜索文档（id 或标题）">
+          <button id="search-btn">搜索</button>
+        </div>
+        <button class="toggle" id="snippet-toggle" title="只显示命中段落，避免在长文里滚动">片段模式</button>
+      </div>
+      <div class="results" id="results"></div>
+    </div>
+    <div class="docbody" id="docbody"><div id="doctext">← 从左侧选一条问题</div></div>
+  </section>
+
+  <aside class="side">
+    <div class="side-inner">
+      <div class="qcard">
+        <div class="label" id="cat-label">类别</div>
+        <div class="question" id="question">—</div>
+        <div class="sense" id="sense"></div>
+        <div class="en" id="question-en-view" style="display:none"></div>
+      </div>
+
+      <div class="sec">
+        <h3>建议证据</h3>
+        <span class="n" id="sug-count"></span>
+        <span class="spacer"></span>
+        <button id="adopt-all" style="font-size:11.5px;padding:3px 9px" disabled>采用前 N 条</button>
+      </div>
+      <div id="sugs"><div class="hintline">机器已从候选文档里挑出最像答案的句子，点「采用」即可。</div></div>
+
+      <div class="sec">
+        <h3>已加入的证据</h3>
+        <span class="n" id="ev-count"></span>
+      </div>
+      <div class="evlist" id="evlist"></div>
+
+      <div class="sec"><h3>手动选择</h3></div>
+      <div class="selbox" id="selbox">在左侧选中原文，或直接用上面的建议。</div>
+      <button class="wide" id="add-ev" disabled style="margin-bottom:10px">加入选中文本</button>
+
+      <div class="field">
+        <label for="domain">预期领域</label>
+        <select id="domain">
+          <option value="">(不限)</option><option value="ai">ai</option>
+          <option value="network">network</option><option value="se">se</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="answer">标准答案（可简写）</label>
+        <textarea id="answer" placeholder="用一句话写清正确结论"></textarea>
+        <div class="hintline" id="answer-hint">—</div>
+      </div>
+      <div class="field">
+        <label for="phrases">关键短语（逗号分隔，可选）</label>
+        <input id="phrases" placeholder="例：GetRequest-PDU, refresh token">
+      </div>
+    </div>
+
+    <div class="actions">
+      <button class="primary" id="save">保存</button>
+      <button class="danger" id="refuse">拒答</button>
+      <button id="skip">跳过</button>
+      <button class="danger" id="undo" style="display:none">撤回</button>
+    </div>
+    <div class="hintline" style="padding:0 13px 9px" id="side-hint"></div>
+  </aside>
+</main>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const state = {
+  scope: "pending", items: [], current: null, docs: [], docIndex: 0,
+  selection: null, evidences: [], raw: "", windowBase: 0, windowEnd: 0,
+  suggestions: [], snippet: true, focus: null,
+};
+
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g,
+  (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+function toast(msg, isErr) {
+  const el = $("toast");
+  el.textContent = msg;
+  el.className = "toast show" + (isErr ? " err" : "");
+  clearTimeout(el._t);
+  el._t = setTimeout(() => { el.className = "toast"; }, isErr ? 5000 : 2000);
+}
+
+async function api(path, opts) {
+  const res = await fetch(path, opts);
+  if (!res.ok) {
+    let detail = res.statusText;
+    try { const j = await res.json(); detail = j.detail || JSON.stringify(j); } catch (e) {}
+    throw new Error(detail);
+  }
+  return res.json();
+}
+
+const ANSWER_HINTS = {
+  homonym: "留空可以：自动用「正确语义」兜底。",
+  version_conflict: "建议填一句：跨文档题缺参照就无法评价生成。",
+  multi_hop: "建议填一句：多跳题缺参照时只能看检索指标。",
+  single_hop: "留空可以：单跳主要考检索。",
+  unanswerable: "无需填写。",
+};
+
+/* ---------- 高亮渲染 ---------- */
+
+function buildMarks(text, terms, focus) {
+  const lower = text.toLowerCase();
+  const marks = [];
+  for (const t of terms) {
+    if (!t || t.length < 3) continue;
+    let i = lower.indexOf(t);
+    let n = 0;
+    while (i >= 0 && n < 80) {
+      marks.push([i, i + t.length, 1]);
+      i = lower.indexOf(t, i + 1);
+      n++;
+    }
+  }
+  if (focus && focus.start != null) {
+    const s = focus.start - state.windowBase;
+    const e = focus.end - state.windowBase;
+    if (s >= 0 && e <= text.length && s < e) marks.push([s, e, 0]);
+  }
+  marks.sort((a, b) => a[0] - b[0] || a[2] - b[2]);
+  let html = "", cursor = 0;
+  for (const [s, e, kind] of marks) {
+    if (s < cursor) continue;
+    html += esc(text.slice(cursor, s));
+    html += `<mark class="${kind === 0 ? "focus" : "term"}">${esc(text.slice(s, e))}</mark>`;
+    cursor = e;
+  }
+  html += esc(text.slice(cursor));
+  return html;
+}
+
+function termsForHighlight() {
+  const set = new Set();
+  for (const s of state.suggestions) for (const t of (s.terms || [])) set.add(t);
+  if (state.current) {
+    for (const t of (state.current.suggestions || [])) for (const x of (t.terms || [])) set.add(x);
+  }
+  return [...set];
+}
+
+function renderDocText() {
+  const body = $("doctext");
+  if (!state.raw) { body.textContent = "（没有可展示的文档）"; return; }
+  // 只渲染窗口内的文本：长文（RFC 十几万字）整篇塞进 DOM 会让页面卡死，
+  // 而且坐标换算依赖「渲染出来的这段」——所以窗口必须是一段连续区间。
+  const text = state.raw.slice(state.windowBase, state.windowEnd);
+  let html = buildMarks(text, termsForHighlight(), state.focus);
+  if (state.windowEnd < state.raw.length || state.windowBase > 0) {
+    html += `<div class="trunc-note">—— 片段 ${state.windowBase}–${state.windowEnd} / 共 ${state.raw.length} 字，` +
+            `上方建议里的「在原文定位」可跳到其他位置 ——</div>`;
+  }
+  body.innerHTML = html;
+  if (state.focus) {
+    const el = body.querySelector("mark.focus");
+    if (el) el.scrollIntoView({ block: "center" });
+  } else {
+    $("docbody").scrollTop = 0;
+  }
+}
+
+/* ---------- 加载 ---------- */
+
+function renderProgress(stats) {
+  const parts = Object.entries(stats).map(([k, v]) => `${k} ${v.current}/${v.target}`);
+  const cur = Object.values(stats).reduce((a, v) => a + v.current, 0);
+  const tgt = Object.values(stats).reduce((a, v) => a + v.target, 0);
+  $("progress").textContent = `总计 ${cur}/${tgt} · ` + parts.join(" · ");
+}
+
+async function loadState() {
+  const data = await api(`/api/label/state?scope=${state.scope}`);
+  state.items = data.items;
+  renderProgress(data.stats);
+  $("scope-pending").textContent = `待标注 ${data.pending}`;
+  $("scope-done").textContent = `已完成 ${data.done}`;
+
+  const list = $("list");
+  list.innerHTML = "";
+  if (!state.items.length) {
+    list.innerHTML = `<div class="done">${state.scope === "pending" ? "候选已全部标注完" : "还没有已标注条目"}</div>`;
+    return;
+  }
+  const groups = {};
+  for (const it of state.items) (groups[it.category_label] ||= []).push(it);
+  for (const [cat, arr] of Object.entries(groups)) {
+    const h = document.createElement("h2");
+    h.textContent = `${cat} · ${arr.length}`;
+    list.appendChild(h);
+    for (const it of arr) {
+      const div = document.createElement("div");
+      div.className = "item";
+      div.dataset.qid = it.qid;
+      const need = it.expected_evidence_count || 1;
+      let badge = "";
+      if (state.scope === "done") {
+        badge = it.answerable
+          ? `<span class="badge${it.evidence_count >= need ? " full" : ""}">证据 ${it.evidence_count}/${need}</span>`
+          : `<span class="badge refuse">应拒答</span>`;
+        div.classList.add("done");
+      } else if (need > 1) {
+        badge = `<span class="badge">需 ${need} 条</span>`;
+      }
+      div.innerHTML = `<div class="q">${esc(it.question)}</div>
+                       <div class="tag"><span>${esc(it.qid)}</span>${badge}</div>`;
+      div.onclick = () => selectItem(it.qid);
+      list.appendChild(div);
+    }
+  }
+  markActive();
+}
+
+function markActive() {
+  document.querySelectorAll(".item").forEach((el) =>
+    el.classList.toggle("active", el.dataset.qid === state.current?.qid));
+}
+
+/* ---------- 建议证据 ---------- */
+
+function docMeta(docId) {
+  return state.docs.find((d) => d.doc_id === docId) || {};
+}
+
+function renderSuggestions() {
+  const box = $("sugs");
+  const list = state.suggestions || [];
+  $("sug-count").textContent = list.length ? `${list.length} 条候选` : "";
+  const need = state.current?.expected_evidence_count || 1;
+  $("adopt-all").disabled = list.length === 0;
+  $("adopt-all").textContent = `采用前 ${need} 条`;
+
+  if (!list.length) {
+    box.innerHTML = `<div class="hintline">没有自动挑出候选句。可直接在左侧读原文选，或用搜索换一篇文档。</div>`;
+    return;
+  }
+
+  box.innerHTML = "";
+  list.forEach((s, i) => {
+    const meta = docMeta(s.doc_id);
+    const adopted = state.evidences.some(
+      (e) => e.doc_id === s.doc_id && e.span_start === s.span_start && e.span_end === s.span_end);
+    const div = document.createElement("div");
+    div.className = "sug";
+    div.innerHTML = `
+      <div class="top">
+        ${i < 5 ? `<kbd class="kbdhint">${i + 1}</kbd>` : ""}
+        <span class="src${s.source === "ilike" ? " dim" : ""}">${esc(s.source)}</span>
+        <span title="${esc(s.doc_id)}">${esc((meta.title || s.doc_id).slice(0, 34))}</span>
+        <span>· ${(s.quote || "").length} 字</span>
+      </div>
+      <div class="txt">${buildMarks(s.quote, s.terms || [], { start: 0, end: 0 })}</div>
+      <div class="act">
+        <button class="adopt">${adopted ? "已采用" : "采用"}</button>
+        <button class="locate">在原文定位</button>
+      </div>`;
+    div.querySelector(".adopt").onclick = () => adoptSuggestion(i);
+    div.querySelector(".locate").onclick = () => locateSuggestion(i);
+    box.appendChild(div);
+  });
+}
+
+function adoptSuggestion(i) {
+  const s = (state.suggestions || [])[i];
+  if (!s) return;
+  const dup = state.evidences.find(
+    (e) => e.doc_id === s.doc_id && e.span_start === s.span_start && e.span_end === s.span_end);
+  if (dup) { toast("这条已经在证据里了"); return; }
+  state.evidences.push({
+    doc_id: s.doc_id, span_start: s.span_start, span_end: s.span_end,
+    quote: s.quote, _pending: true,
+  });
+  $("save").disabled = false;
+  renderEvidences();
+  renderSuggestions();
+}
+
+async function adoptTopN() {
+  const need = state.current?.expected_evidence_count || 1;
+  const used = new Set(state.evidences.map((e) => e.doc_id));
+  const chosen = [];
+  for (const s of state.suggestions) {
+    if (chosen.length >= need) break;
+    const dup = state.evidences.some(
+      (e) => e.doc_id === s.doc_id && e.span_start === s.span_start && e.span_end === s.span_end);
+    if (dup) continue;
+    // 多跳题尽量每条来自不同文档
+    if (need > 1 && used.has(s.doc_id) && chosen.length < need) {
+      const stillNeeded = need - chosen.length;
+      const remaining = state.suggestions.filter((x) => !used.has(x.doc_id) && !chosen.includes(x));
+      if (remaining.length >= stillNeeded) continue;
+    }
+    chosen.push(s);
+    used.add(s.doc_id);
+  }
+  if (!chosen.length) { toast("没有可采用的建议"); return; }
+  for (const s of chosen) {
+    state.evidences.push({
+      doc_id: s.doc_id, span_start: s.span_start, span_end: s.span_end,
+      quote: s.quote, _pending: true,
+    });
+  }
+  $("save").disabled = false;
+  renderEvidences();
+  renderSuggestions();
+  toast(`已采用 ${chosen.length} 条，按 Enter 保存`);
+}
+
+function locateSuggestion(i) {
+  const s = (state.suggestions || [])[i];
+  if (!s) return;
+  const idx = state.docs.findIndex((d) => d.doc_id === s.doc_id);
+  (async () => {
+    if (idx >= 0 && idx !== state.docIndex) await loadDoc(idx, true);
+    setWindowAround(s.span_start, s.span_end);
+  })();
+}
+
+/* ---------- 文档视图 ---------- */
+
+const SNIPPET_PAD = 700;
+const SNIPPET_MAX = 9000;
+
+function setWindowAround(start, end) {
+  if (!state.raw) return;
+  const from = Math.max(0, start - SNIPPET_PAD);
+  const to = Math.min(state.raw.length, Math.max(end + SNIPPET_PAD, from + 600));
+  // 尽量对齐到行边界，避免从半个单词开始
+  const lineStart = state.raw.lastIndexOf("\n", from);
+  const lineEnd = state.raw.indexOf("\n", to);
+  state.windowBase = lineStart > 0 ? lineStart + 1 : 0;
+  state.windowEnd = lineEnd > 0 ? lineEnd : state.raw.length;
+  state.focus = { start, end };
+  renderDocText();
+}
+
+function renderWindowFull() {
+  state.windowBase = 0;
+  state.windowEnd = state.raw.length;
+  state.focus = null;
+  renderDocText();
+}
+
+function renderTabs() {
+  const tabs = $("tabs");
+  tabs.innerHTML = "";
+  state.docs.forEach((d, i) => {
+    const el = document.createElement("div");
+    el.className = "tab" + (i === state.docIndex ? " active" : "");
+    const title = d.title || "无标题";
+    el.innerHTML = `<span title="${esc(d.doc_id)}">${esc(title.slice(0, 30))}</span>` +
+      (d.is_deprecated ? `<span class="dep">旧版</span>` : "");
+    el.onclick = () => loadDoc(i);
+    tabs.appendChild(el);
+  });
+}
+
+async function loadDoc(index, keepWindow) {
+  if (!state.docs.length) {
+    state.raw = "";
+    $("doctext").textContent = "（没有可展示的文档）";
+    return;
+  }
+  state.docIndex = index;
+  state.selection = null;
+  $("add-ev").disabled = true;
+  $("selbox").className = "selbox";
+  $("selbox").textContent = "在左侧选中原文，或直接用上面的建议。";
+  const doc = state.docs[index];
+  $("doctext").textContent = "加载中…";
+  const data = await api(`/api/label/doc/${encodeURIComponent(doc.doc_id)}`);
+  state.raw = data.raw_text || "";
+  if (!keepWindow) {
+    if (state.snippet && state.raw.length > 20000) {
+      // 长文默认只显示开头一段，避免浏览器渲染十几万字
+      state.windowBase = 0;
+      state.windowEnd = Math.min(state.raw.length, SNIPPET_MAX);
+      state.focus = null;
+    } else {
+      state.windowBase = 0;
+      state.windowEnd = state.raw.length;
+      state.focus = null;
+    }
+  }
+  renderTabs();
+  renderDocText();
+}
+
+$("snippet-toggle").onclick = async () => {
+  state.snippet = !state.snippet;
+  $("snippet-toggle").classList.toggle("on", state.snippet);
+  if (!state.snippet) renderWindowFull();
+  else if (state.focus) setWindowAround(state.focus.start, state.focus.end);
+  else {
+    state.windowBase = 0;
+    state.windowEnd = Math.min(state.raw.length, SNIPPET_MAX);
+    state.focus = null;
+    renderDocText();
+  }
+};
+
+/* ---------- 选中 ---------- */
+
+function captureSelection() {
+  const pre = $("doctext");
+  const sel = window.getSelection();
+  if (!sel || sel.rangeCount === 0 || sel.isCollapsed) return null;
+  const range = sel.getRangeAt(0);
+  if (!pre.contains(range.startContainer) || !pre.contains(range.endContainer)) return null;
+  const text = range.toString();
+  if (!text.trim() || text.length < 6) return null;
+  const before = document.createRange();
+  before.selectNodeContents(pre);
+  before.setEnd(range.startContainer, range.startOffset);
+  const local = before.toString().length;
+  return { start: state.windowBase + local, end: state.windowBase + local + text.length, text };
+}
+
+function onSelection() {
+  if (!state.current) return;
+  const captured = captureSelection();
+  if (!captured) return;
+  state.selection = captured;
+  const box = $("selbox");
+  box.className = "selbox has";
+  box.innerHTML = `<div class="span">${captured.end - captured.start} 字 · 起点 ${captured.start}</div>
+    <div style="margin-top:5px">${esc(captured.text.slice(0, 200))}${captured.text.length > 200 ? "…" : ""}</div>`;
+  $("add-ev").disabled = false;
+}
+
+document.addEventListener("selectionchange", () => {
+  clearTimeout(window._selT);
+  window._selT = setTimeout(onSelection, 120);
+});
+
+$("add-ev").onclick = () => {
+  if (!state.selection || !state.docs.length) return;
+  const doc = state.docs[state.docIndex];
+  state.evidences.push({
+    doc_id: doc.doc_id,
+    span_start: state.selection.start,
+    span_end: state.selection.end,
+    quote: state.selection.text,
+    _pending: true,
+  });
+  state.selection = null;
+  $("add-ev").disabled = true;
+  $("selbox").className = "selbox";
+  $("selbox").textContent = "已加入。";
+  $("save").disabled = false;
+  renderEvidences();
+};
+
+/* ---------- 证据列表 / 保存 ---------- */
+
+function renderEvidences() {
+  const box = $("evlist");
+  $("ev-count").textContent = state.evidences.length
+    ? `${state.evidences.length} 条` : "";
+  box.innerHTML = "";
+  if (!state.evidences.length) {
+    box.innerHTML = `<div class="hintline">还没有证据。</div>`;
+    return;
+  }
+  state.evidences.forEach((ev, i) => {
+    const meta = docMeta(ev.doc_id);
+    const div = document.createElement("div");
+    div.className = "ev";
+    div.innerHTML = `<div class="body">
+        <div class="span">${esc((meta.title || ev.doc_id).slice(0, 30))} [${ev.span_start}:${ev.span_end}]${ev._pending ? " · 待保存" : ""}</div>
+        <div class="txt">${esc((ev.quote || "").slice(0, 190))}</div>
+      </div>
+      <button class="del" title="移除">×</button>`;
+    div.querySelector(".del").onclick = () => {
+      state.evidences.splice(i, 1);
+      renderEvidences();
+      renderSuggestions();
+    };
+    box.appendChild(div);
+  });
+}
+
+function collectPayload() {
+  return {
+    qid: state.current.qid,
+    answerable: true,
+    evidences: state.evidences.map((e) => ({
+      doc_id: e.doc_id, quote: e.quote, start: e.span_start, end: e.span_end,
+    })),
+    answer: $("answer").value.trim(),
+    domain: $("domain").value,
+    phrases: $("phrases").value,
+    question_en: state.current.question_en || "",
+  };
+}
+
+async function saveCurrent(auto) {
+  if (!state.current) return false;
+  if (!state.evidences.length) {
+    toast("至少需要一条证据；若无依据请按 R 标记拒答", true);
+    return false;
+  }
+  $("save").disabled = true;
+  try {
+    const r = await api("/api/label/save", {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(collectPayload()),
+    });
+    if (!auto) toast(`已保存 ${r.qid} · ${r.evidences} 条证据`);
+    const next = nextQid();
+    await loadState();
+    if (next) await selectItem(next);
+    return true;
+  } catch (err) {
+    toast("保存失败：" + err.message, true);
+    $("save").disabled = false;
+    return false;
+  }
+}
+
+$("save").onclick = () => saveCurrent(false);
+$("adopt-all").onclick = () => adoptTopN();
+
+$("refuse").onclick = async () => {
+  if (!state.current) return;
+  try {
+    await api("/api/label/save", {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        qid: state.current.qid, answerable: false, evidences: [],
+        question_en: state.current.question_en || "",
+      }),
+    });
+    const next = nextQid();
+    await loadState();
+    if (next) await selectItem(next);
+  } catch (err) { toast("操作失败：" + err.message, true); }
+};
+
+$("undo").onclick = async () => {
+  if (!state.current) return;
+  try {
+    await api(`/api/label/item/${encodeURIComponent(state.current.qid)}`, { method: "DELETE" });
+    const qid = state.current.qid;
+    await loadState();
+    await selectItem(qid);
+  } catch (err) { toast("撤回失败：" + err.message, true); }
+};
+
+function nextQid() {
+  if (state.scope !== "pending") return null;
+  const idx = state.items.findIndex((it) => it.qid === state.current?.qid);
+  const rest = state.items.slice(idx + 1);
+  return rest.length ? rest[0].qid : (state.items[0]?.qid ?? null);
+}
+
+$("skip").onclick = async () => {
+  if (!state.current || state.scope !== "pending") return;
+  const idx = state.items.findIndex((it) => it.qid === state.current.qid);
+  const rotated = [...state.items.slice(idx + 1), ...state.items.slice(0, Math.max(idx, 0))];
+  const next = rotated.find((it) => it.qid !== state.current.qid);
+  if (next) await selectItem(next.qid);
+};
+
+/* ---------- 搜索 ---------- */
+
+$("search-btn").onclick = async () => {
+  const q = $("search-q").value.trim();
+  if (!q) return;
+  try {
+    const data = await api(`/api/label/search?q=${encodeURIComponent(q)}`);
+    const box = $("results");
+    if (!data.results.length) {
+      box.className = "results show";
+      box.innerHTML = '<div class="done">没有匹配文档</div>';
+      return;
+    }
+    box.className = "results show";
+    box.innerHTML = "";
+    for (const r of data.results) {
+      const el = document.createElement("div");
+      el.className = "result";
+      el.innerHTML = `<div>${esc(r.title || "无标题")} <span class="badge">${esc(r.domain)}</span></div>
+                      <div class="did">${esc(r.doc_id)} · ${r.char_count} 字</div>`;
+      el.onclick = async () => {
+        if (!state.docs.some((d) => d.doc_id === r.doc_id)) state.docs.push(r);
+        box.className = "results";
+        $("search-q").value = "";
+        await loadDoc(state.docs.findIndex((d) => d.doc_id === r.doc_id));
+        // 换文档后立刻为这篇文档算建议句
+        try {
+          const s = await api(`/api/label/suggest?qid=${encodeURIComponent(state.current.qid)}&doc_id=${encodeURIComponent(r.doc_id)}`);
+          if (s.suggestions?.length) {
+            state.suggestions = s.suggestions;
+            renderSuggestions();
+            setWindowAround(s.suggestions[0].span_start, s.suggestions[0].span_end);
+          }
+        } catch (e) {}
+      };
+      box.appendChild(el);
+    }
+  } catch (err) { toast("搜索失败：" + err.message, true); }
+};
+$("search-q").addEventListener("keydown", (e) => { if (e.key === "Enter") $("search-btn").click(); });
+
+/* ---------- 选择题目 ---------- */
+
+async function selectItem(qid) {
+  const item = await api(`/api/label/item/${encodeURIComponent(qid)}`);
+  state.current = item;
+  state.docs = item.docs.slice();
+  state.docIndex = 0;
+  state.selection = null;
+  state.evidences = (item.evidences || []).map((e) => ({ ...e, _pending: false }));
+  state.suggestions = item.suggestions || [];
+  state.focus = null;
+
+  $("cat-label").textContent = `${item.category_label} · ${item.qid}`;
+  $("question").textContent = item.question;
+  $("sense").innerHTML = item.sense ? `<b>正确语义：</b>${esc(item.sense)}` : "";
+  const en = $("question-en-view");
+  en.style.display = item.question_en ? "" : "none";
+  en.textContent = item.question_en || "";
+  $("domain").value = item.expected_domain || "";
+  $("answer").value = item.gold_answer || "";
+  $("phrases").value = "";
+  $("answer-hint").textContent = ANSWER_HINTS[item.category] || "";
+  $("answer-hint").className = "hintline" +
+    (item.category === "multi_hop" || item.category === "version_conflict" ? " warn" : "");
+  $("undo").style.display = item.labelled ? "" : "none";
+  $("side-hint").textContent = item.expected_evidence_count > 1
+    ? `此题需要 ${item.expected_evidence_count} 条证据，可来自不同文档；建议先点「采用前 N 条」。`
+    : "点「采用」即可，无需读全文。";
+
+  $("selbox").className = "selbox";
+  $("selbox").textContent = "在左侧选中原文，或直接用上面的建议。";
+  $("add-ev").disabled = true;
+  $("save").disabled = state.evidences.length === 0;
+
+  renderSuggestions();
+  renderEvidences();
+  renderTabs();
+  await loadDoc(0);
+  // 自动把视图落到第一条建议上
+  if (state.suggestions.length) {
+    const s = state.suggestions[0];
+    const idx = state.docs.findIndex((d) => d.doc_id === s.doc_id);
+    if (idx >= 0 && idx !== state.docIndex) await loadDoc(idx, true);
+    setWindowAround(s.span_start, s.span_end);
+  }
+  markActive();
+}
+
+/* ---------- 键盘 ---------- */
+
+document.addEventListener("keydown", (e) => {
+  const tag = (e.target?.tagName || "").toLowerCase();
+  if (tag === "input" || tag === "textarea" || tag === "select") return;
+  if (e.metaKey || e.ctrlKey || e.altKey) return;
+
+  if (e.key >= "1" && e.key <= "5") {
+    const i = Number(e.key) - 1;
+    if (state.suggestions[i]) { adoptSuggestion(i); e.preventDefault(); }
+    return;
+  }
+  if (e.key === "Enter") { saveCurrent(false); e.preventDefault(); return; }
+  if (e.key === "r" || e.key === "R") { $("refuse").click(); e.preventDefault(); return; }
+  if (e.key === "s" || e.key === "S") { $("skip").click(); e.preventDefault(); return; }
+  if (e.key === "g" || e.key === "G") { adoptTopN(); e.preventDefault(); return; }
+});
+
+function switchScope(scope) {
+  state.scope = scope;
+  $("scope-pending").classList.toggle("active", scope === "pending");
+  $("scope-done").classList.toggle("active", scope === "done");
+  loadState().then(() => { if (state.items.length) selectItem(state.items[0].qid); })
+    .catch((e) => toast("加载失败：" + e.message, true));
+}
+$("scope-pending").onclick = () => switchScope("pending");
+$("scope-done").onclick = () => switchScope("done");
+
+$("snippet-toggle").classList.toggle("on", state.snippet);
+loadState().then(() => {
+  if (state.items.length) selectItem(state.items[0].qid);
+}).catch((e) => toast("加载失败：" + e.message, true));
+</script>
+</body>
+</html>

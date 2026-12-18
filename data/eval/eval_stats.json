@@ -1,0 +1,25 @@
+{
+  "progress": {
+    "single_hop": {
+      "current": 70,
+      "target": 70
+    },
+    "multi_hop": {
+      "current": 41,
+      "target": 50
+    },
+    "homonym": {
+      "current": 23,
+      "target": 40
+    },
+    "version_conflict": {
+      "current": 9,
+      "target": 9
+    },
+    "unanswerable": {
+      "current": 29,
+      "target": 30
+    }
+  },
+  "total": 172
+}

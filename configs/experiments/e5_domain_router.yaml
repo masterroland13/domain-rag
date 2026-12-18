@@ -1,0 +1,59 @@
+# E5 · 唯一新增变量：领域路由（软加权 + 低置信回退）+ 版本状态标注
+# 这是同名异义/homonym 子集的主要收益来源。
+name: e5_domain_router
+description: 小模型领域路由软加权 + 废弃版本标注，全链路完整版
+
+corpus:
+  chunk_strategy: parent_child
+  parent_child:
+    parent_size: 1024
+    child_size: 256
+    child_overlap: 32
+
+retrieval:
+  mode: hybrid_rrf
+  dense_top_k: 20
+  bm25_top_k: 20
+  rrf_k: 60
+  candidate_top_k: 20
+
+rerank:
+  enabled: true
+  provider: bge
+  model: BAAI/bge-reranker-v2-m3
+  top_n: 5
+
+router:
+  enabled: true
+  mode: soft_boost
+  model: Qwen/Qwen2.5-7B-Instruct
+  confidence_min: 0.80
+  boost: 1.3
+
+rewrite:
+  enabled: true
+  max_queries: 3
+  model: Qwen/Qwen2.5-7B-Instruct
+  temperature: 0.0
+
+context:
+  max_tokens: 3500
+  dedup_parent: true
+  annotate_version_status: true
+
+generation:
+  model: deepseek-chat
+  temperature: 0.0
+  max_tokens: 900
+
+verification:
+  strict_citation_check: true
+  retry_on_invalid_citation: 1
+
+gate:
+  enable_refusal_gate: true
+  rerank_threshold: 0.35
+
+eval:
+  repeats: 3
+  fail_on_regression: true

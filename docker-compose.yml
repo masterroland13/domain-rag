@@ -1,0 +1,21 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    container_name: domain-rag-db
+    environment:
+      POSTGRES_USER: domain_rag
+      POSTGRES_PASSWORD: domain_rag
+      POSTGRES_DB: domain_rag
+    ports:
+      # 宿主机 5433 -> 容器 5432，避免与本机已有的 PostgreSQL 冲突
+      - "5433:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U domain_rag -d domain_rag"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  pgdata:

@@ -1,0 +1,33 @@
+# 密钥与本地环境
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# 语料与解析产物（体积大，不入库；评测集与报告必须入库）
+data/raw/
+data/parsed/
+data/cache/
+data/lightrag_workdir/
+data/lightrag/
+data/eval/reports/smoke/
+
+# 日志与临时文件
+*.log
+.DS_Store
+Thumbs.db
+
+# Neon CLI 生成的 Node 依赖（neon.ts / package.json 需要保留）
+node_modules/
+package-lock.json
+.neon
+node_modules/

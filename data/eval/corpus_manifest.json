@@ -1,0 +1,32 @@
+{
+  "strategy": "fixed_512",
+  "generated_at": "2026-12-18T11:31:34",
+  "domains": {
+    "ai": {
+      "docs": 541,
+      "chars": 5109927,
+      "parents": 3108,
+      "children": 3108
+    },
+    "se": {
+      "docs": 122,
+      "chars": 1926428,
+      "parents": 1147,
+      "children": 1147
+    },
+    "network": {
+      "docs": 60,
+      "chars": 7683224,
+      "parents": 4376,
+      "children": 4376
+    }
+  },
+  "docs": 703,
+  "skipped": 20,
+  "chunks": 8631,
+  "chars": 14719579,
+  "est_tokens": 4031111,
+  "cost_rmb": 1.9532,
+  "parse_seconds": 10.9,
+  "failures": []
+}

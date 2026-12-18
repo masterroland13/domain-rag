@@ -1,0 +1,492 @@
+{
+  "generated_from": "documents table",
+  "total_docs": 707,
+  "by_domain": {
+    "ai": 527,
+    "network": 60,
+    "se": 120
+  },
+  "deprecated_docs": 9,
+  "version_conflicts": [
+    {
+      "old_doc": "rfc2581",
+      "old_title": "RFC 2581",
+      "old_version": null,
+      "new_doc": "rfc5681",
+      "new_exists": true,
+      "topic": "文档版本演进"
+    },
+    {
+      "old_doc": "rfc2616",
+      "old_title": "RFC 2616",
+      "old_version": null,
+      "new_doc": "rfc7230",
+      "new_exists": true,
+      "topic": "文档版本演进"
+    },
+    {
+      "old_doc": "rfc5246",
+      "old_title": "RFC 5246",
+      "old_version": null,
+      "new_doc": "rfc8446",
+      "new_exists": true,
+      "topic": "文档版本演进"
+    },
+    {
+      "old_doc": "rfc7230",
+      "old_title": "RFC 7230",
+      "old_version": null,
+      "new_doc": "rfc9110",
+      "new_exists": true,
+      "topic": "文档版本演进"
+    },
+    {
+      "old_doc": "rfc7231",
+      "old_title": "RFC 7231",
+      "old_version": null,
+      "new_doc": "rfc9110",
+      "new_exists": true,
+      "topic": "文档版本演进"
+    },
+    {
+      "old_doc": "rfc7232",
+      "old_title": "RFC 7232",
+      "old_version": null,
+      "new_doc": "rfc9110",
+      "new_exists": true,
+      "topic": "文档版本演进"
+    },
+    {
+      "old_doc": "rfc7234",
+      "old_title": "RFC 7234",
+      "old_version": null,
+      "new_doc": "rfc9111",
+      "new_exists": true,
+      "topic": "文档版本演进"
+    },
+    {
+      "old_doc": "rfc7540",
+      "old_title": "RFC 7540",
+      "old_version": null,
+      "new_doc": "rfc9113",
+      "new_exists": true,
+      "topic": "文档版本演进"
+    },
+    {
+      "old_doc": "rfc793",
+      "old_title": "RFC 793",
+      "old_version": null,
+      "new_doc": "rfc9293",
+      "new_exists": true,
+      "topic": "文档版本演进"
+    }
+  ],
+  "homonyms": [
+    {
+      "term": "Agent",
+      "senses": {
+        "ai": "能调用工具、自主规划的 LLM 智能体",
+        "network": "SNMP 中被 Manager 管理的网管代理进程"
+      },
+      "doc_hits": {
+        "ai": [
+          "dify-docs__en__self-host__use-dify__build__new-agent__external-agents",
+          "dify-docs__en__cloud__use-dify__build__new-agent__overview",
+          "dify-docs__en__self-host__use-dify__monitor__analysis",
+          "dify-docs__en__self-host__use-dify__build__new-agent__overview",
+          "autogen-docs__docs__design__03-agent-worker-protocol",
+          "autogen-docs__docs__design__05-services",
+          "dify-docs__en__cloud__use-dify__monitor__analysis",
+          "autogen-docs__docs__design__02-topics"
+        ],
+        "network": [
+          "rfc6265",
+          "rfc7231",
+          "rfc6749",
+          "rfc1945",
+          "rfc1157",
+          "rfc9110",
+          "rfc2616",
+          "rfc7232"
+        ]
+      },
+      "ready": true,
+      "note": "两个领域都有足量命中，可直接构造串域对抗题"
+    },
+    {
+      "term": "Pipeline",
+      "senses": {
+        "ai": "RAG 的检索-生成处理管道",
+        "se": "CI/CD 构建发布流水线"
+      },
+      "doc_hits": {
+        "ai": [
+          "dify-docs__en__cloud__use-dify__knowledge__knowledge-pipeline__readme",
+          "dify-docs__en__self-host__use-dify__knowledge__knowledge-pipeline__readme",
+          "dify-docs__en__cloud__use-dify__knowledge__knowledge-pipeline__create-knowledge-pipeline",
+          "dify-docs__en__cloud__use-dify__knowledge__knowledge-pipeline__publish-knowledge-pipeline",
+          "dify-docs__en__self-host__use-dify__knowledge__knowledge-pipeline__publish-knowledge-pipeline",
+          "dify-docs__en__cloud__use-dify__knowledge__knowledge-pipeline__upload-files",
+          "lightrag-docs__docs__design__pipelineconcurrencycontract",
+          "lightrag-docs__docs__clientcli"
+        ],
+        "se": [
+          "system-design-notes__readme",
+          "devops-exercises"
+        ]
+      },
+      "ready": true,
+      "note": "两个领域都有足量命中，可直接构造串域对抗题"
+    },
+    {
+      "term": "Token",
+      "senses": {
+        "ai": "LLM 的文本切分单位，影响上下文预算与计费",
+        "network": "OAuth/JWT 中的访问令牌，用于鉴权"
+      },
+      "doc_hits": {
+        "ai": [
+          "dify-docs__en__self-host__use-dify__workspace__personal-account-management",
+          "dify-docs__en__develop-plugin__dev-guides-and-walkthroughs__tool-oauth",
+          "lightrag-docs__docs__offlinedeployment",
+          "dify-docs__en__cli__personal-access-tokens",
+          "dify-docs__en__cloud__use-dify__workspace__personal-account-management",
+          "dify-docs__en__cli__scripts-and-ci",
+          "fastapi-docs__docs__en__docs__tutorial__security__first-steps",
+          "dify-docs__en__cli__reference__configuration"
+        ],
+        "network": [
+          "rfc6750",
+          "rfc6749",
+          "rfc2697",
+          "rfc2698",
+          "rfc9000",
+          "rfc7519",
+          "rfc8441",
+          "rfc1945"
+        ]
+      },
+      "ready": true,
+      "note": "两个领域都有足量命中，可直接构造串域对抗题"
+    },
+    {
+      "term": "Proxy",
+      "senses": {
+        "ai": "Agent 工具代理 / LLM 代理服务",
+        "network": "正向或反向代理服务器"
+      },
+      "doc_hits": {
+        "ai": [
+          "fastapi-docs__docs__en__docs__advanced__behind-a-proxy",
+          "dify-docs__en__self-host__deploy__quick-start__faqs",
+          "fastapi-docs__docs__en__docs__deployment__https",
+          "dify-docs__en__self-host__deploy__troubleshooting__docker-issues",
+          "dify-docs__en__cli__reference__configuration",
+          "lightrag-docs__docs__multisitedeployment",
+          "litellm",
+          "dify-docs__en__self-host__use-dify__knowledge__file-security-scan-custom-endpoint"
+        ],
+        "network": [
+          "rfc2616",
+          "rfc7230",
+          "rfc9110",
+          "rfc9112",
+          "rfc1945",
+          "rfc8441",
+          "rfc9111",
+          "secret-knowledge"
+        ]
+      },
+      "ready": true,
+      "note": "两个领域都有足量命中，可直接构造串域对抗题"
+    },
+    {
+      "term": "Router",
+      "senses": {
+        "ai": "把查询分派到不同领域或模型的路由器",
+        "network": "转发 IP 报文的三层路由设备",
+        "se": "Web 框架的 URL 路由"
+      },
+      "doc_hits": {
+        "ai": [
+          "fastapi-docs__docs__en__docs__tutorial__bigger-applications",
+          "fastapi-docs__docs__en__docs__advanced__request-body-limits",
+          "fastapi-docs__docs__en__docs__advanced__openapi-callbacks",
+          "fastapi-docs__docs__en__docs__tutorial__frontend",
+          "fastapi-docs__docs__en__docs__how-to__custom-request-and-route",
+          "fastapi-docs__docs__en__docs__advanced__lifespan",
+          "litellm",
+          "lightrag-docs__docs__design__llmcontentmoderation"
+        ],
+        "network": [
+          "rfc2328",
+          "rfc2453",
+          "rfc3022",
+          "rfc3168",
+          "rfc1191",
+          "rfc4291",
+          "rfc2330",
+          "rfc1918"
+        ],
+        "se": [
+          "devops-exercises",
+          "system-design-notes__readme"
+        ]
+      },
+      "ready": true,
+      "note": "两个领域都有足量命中，可直接构造串域对抗题"
+    },
+    {
+      "term": "Retry",
+      "senses": {
+        "ai": "模型 API 限流后的退避重试",
+        "network": "TCP 报文超时重传"
+      },
+      "doc_hits": {
+        "ai": [
+          "dify-docs__en__api-reference__guides__errors",
+          "dify-docs__en__cloud__use-dify__nodes__code",
+          "dify-docs__en__self-host__use-dify__nodes__code",
+          "dify-docs__en__cloud__use-dify__nodes__http-request",
+          "dify-docs__en__cloud__use-dify__knowledge__knowledge-storage-limit",
+          "lightrag-docs__docs__design__llmcontentmoderation",
+          "dify-docs__en__cli__reference__results-errors-and-exit-codes",
+          "lightrag-docs__docs__design__pipelineconcurrencycontract"
+        ],
+        "network": [
+          "rfc4271",
+          "rfc9000",
+          "rfc8446",
+          "rfc7231",
+          "rfc9112",
+          "rfc7230",
+          "rfc2616",
+          "rfc9110"
+        ]
+      },
+      "ready": true,
+      "note": "两个领域都有足量命中，可直接构造串域对抗题"
+    },
+    {
+      "term": "Session",
+      "senses": {
+        "ai": "多轮对话的会话上下文",
+        "network": "传输层的会话建立与维护"
+      },
+      "doc_hits": {
+        "ai": [
+          "dify-docs__en__cli__manage-sign-in",
+          "fastapi-docs__docs__en__docs__advanced__advanced-dependencies",
+          "dify-docs__en__develop-plugin__features-and-specs__advanced-development__reverse-invocation-tool",
+          "dify-docs__en__develop-plugin__features-and-specs__advanced-development__reverse-invocation-model",
+          "dify-docs__en__cli__upgrade-across-1-18",
+          "dify-docs__en__develop-plugin__features-and-specs__advanced-development__reverse-invocation-app",
+          "dify-docs__en__develop-plugin__features-and-specs__advanced-development__reverse-invocation-node",
+          "dify-docs__en__develop-plugin__features-and-specs__plugin-types__persistent-storage-kv"
+        ],
+        "network": [
+          "rfc3022",
+          "rfc3550",
+          "rfc5246",
+          "rfc6265",
+          "rfc8446",
+          "rfc6750",
+          "rfc4271",
+          "rfc792"
+        ]
+      },
+      "ready": true,
+      "note": "两个领域都有足量命中，可直接构造串域对抗题"
+    },
+    {
+      "term": "Cache",
+      "senses": {
+        "ai": "LLM 响应缓存以减少重复计费",
+        "network": "HTTP 缓存与代理缓存"
+      },
+      "doc_hits": {
+        "ai": [
+          "lightrag-docs__docs__offlinedeployment",
+          "dify-docs__en__cloud__use-dify__debug__step-run",
+          "dify-docs__en__self-host__use-dify__debug__step-run",
+          "lightrag-docs__docs__design__purgerecoverycontract",
+          "fastapi-docs__docs__en__docs__tutorial__dependencies__sub-dependencies",
+          "lightrag-docs__docs__parserdebugcli",
+          "fastapi-docs__docs__en__docs__how-to__extending-openapi",
+          "fastapi-docs__docs__en__docs__advanced__settings"
+        ],
+        "network": [
+          "rfc9111",
+          "rfc7234",
+          "rfc2616",
+          "rfc7232",
+          "rfc1034",
+          "rfc7541",
+          "rfc1035",
+          "rfc9110"
+        ]
+      },
+      "ready": true,
+      "note": "两个领域都有足量命中，可直接构造串域对抗题"
+    },
+    {
+      "term": "Embedding",
+      "senses": {
+        "ai": "把文本编码为向量以支持语义检索",
+        "se": "把配置或资源嵌入到宿主程序"
+      },
+      "doc_hits": {
+        "ai": [
+          "lightrag-docs__docs__asymmetricembedding",
+          "dify-docs__en__cloud__use-dify__knowledge-base__multimodal-retrieval",
+          "pgvector",
+          "lightrag-docs__docs__dockerdeployment",
+          "dify-docs__en__cloud__use-dify__knowledge__manage-knowledge__introduction",
+          "dify-docs__en__self-host__use-dify__knowledge__manage-knowledge__introduction",
+          "lightrag-docs__docs__llmprovideroptions",
+          "lightrag-docs__docs__programingwithcore"
+        ],
+        "se": [
+          "node-sections__sections__security__secureheaders"
+        ]
+      },
+      "ready": true,
+      "note": "两个领域都有足量命中，可直接构造串域对抗题"
+    },
+    {
+      "term": "Chunk",
+      "senses": {
+        "ai": "RAG 中切分后的文本片段",
+        "network": "分块传输编码（Chunked Transfer-Encoding）"
+      },
+      "doc_hits": {
+        "ai": [
+          "dify-docs__en__cloud__use-dify__knowledge__create-knowledge__chunking-and-cleaning-text",
+          "dify-docs__en__self-host__use-dify__knowledge__manage-knowledge__maintain-knowledge-documents",
+          "dify-docs__en__self-host__use-dify__knowledge__create-knowledge__chunking-and-cleaning-text",
+          "dify-docs__en__cloud__use-dify__knowledge__manage-knowledge__maintain-knowledge-documents",
+          "dify-docs__en__api-reference__guides__knowledge",
+          "lightrag-docs__docs__thirdpartychunker",
+          "dify-docs__en__cloud__use-dify__knowledge-base__retrieval-settings",
+          "dify-docs__en__cloud__use-dify__knowledge-base__test-and-tune"
+        ],
+        "network": [
+          "rfc9112",
+          "rfc7230",
+          "rfc2616",
+          "rfc3550",
+          "rfc9110"
+        ]
+      },
+      "ready": true,
+      "note": "两个领域都有足量命中，可直接构造串域对抗题"
+    }
+  ],
+  "multihop": [
+    {
+      "topic": "TCP 连接建立",
+      "hint": "对比 RFC 793 与 RFC 9293 对三次握手的描述差异",
+      "hint_en": "Compare how RFC 793 and RFC 9293 describe the TCP three-way handshake, and explain what changed.",
+      "doc_candidates": [
+        "fastapi-docs__docs__en__docs__deployment__https",
+        "lightrag-docs__docs__applecontainersetup",
+        "rfc1157",
+        "rfc1191",
+        "rfc1213",
+        "rfc1918"
+      ],
+      "ready": true
+    },
+    {
+      "topic": "HTTP 语义演进",
+      "hint": "对比 RFC 2616 / RFC 7231 / RFC 9110 的方法语义变化",
+      "hint_en": "Compare the method semantics defined in RFC 2616, RFC 7231, and RFC 9110.",
+      "doc_candidates": [
+        "autogen",
+        "autogen-docs__docs__design__01-programming-model",
+        "autogen-docs__docs__design__02-topics",
+        "autogen-docs__docs__dotnet__core__index",
+        "autogen-docs__docs__dotnet__core__protobuf-message-types",
+        "autogen-docs__docs__dotnet__core__tutorial"
+      ],
+      "ready": true
+    },
+    {
+      "topic": "TLS 版本差异",
+      "hint": "对比 RFC 5246 与 RFC 8446 的握手流程",
+      "hint_en": "Compare the handshake flow in RFC 5246 (TLS 1.2) and RFC 8446 (TLS 1.3).",
+      "doc_candidates": [
+        "dify-docs__en__self-host__use-dify__build__new-agent__prepare-external-agents",
+        "fastapi-docs__docs__en__docs__deployment__concepts",
+        "fastapi-docs__docs__en__docs__deployment__https",
+        "rfc5246",
+        "rfc6749",
+        "rfc8446"
+      ],
+      "ready": true
+    },
+    {
+      "topic": "DNS 解析流程",
+      "hint": "结合 RFC 1034 与 RFC 1035 说明递归与迭代解析",
+      "hint_en": "Explain recursive and iterative DNS resolution using RFC 1034 and RFC 1035.",
+      "doc_candidates": [
+        "autogen-docs__docs__design__01-programming-model",
+        "dify-docs__en__self-host__deploy__troubleshooting__integrations",
+        "lightrag-docs__docs__applecontainersetup",
+        "rfc1034",
+        "rfc6891",
+        "devops-exercises"
+      ],
+      "ready": true
+    },
+    {
+      "topic": "SNMP 安全模型",
+      "hint": "结合 RFC 3411 与 RFC 3414 说明 USM 认证流程",
+      "hint_en": "Explain the SNMPv3 User-based Security Model authentication flow using RFC 3411 and RFC 3414.",
+      "doc_candidates": [
+        "langchain-rag-demo",
+        "rfc1157",
+        "rfc1213",
+        "rfc2453",
+        "rfc3411",
+        "rfc3412"
+      ],
+      "ready": true
+    },
+    {
+      "topic": "OAuth 令牌使用",
+      "hint": "结合 RFC 6749 与 RFC 6750 说明 Bearer Token 的获取与使用",
+      "hint_en": "Explain how a bearer token is obtained and used, referring to RFC 6749 and RFC 6750.",
+      "doc_candidates": [
+        "dify-docs__en__cli__build-apps",
+        "dify-docs__en__cli__manage-sign-in",
+        "dify-docs__en__cli__scripts-and-ci",
+        "dify-docs__en__cloud__use-dify__knowledge__knowledge-pipeline__authorize-data-source",
+        "dify-docs__en__cloud__use-dify__nodes__trigger__plugin-trigger",
+        "dify-docs__en__cloud__use-dify__workspace__personal-account-management"
+      ],
+      "ready": true
+    },
+    {
+      "topic": "RAG 检索策略",
+      "hint": "对比 LightRAG 与 RAGFlow 的检索与切分策略",
+      "hint_en": "Compare the retrieval and chunking strategies of LightRAG and RAGFlow.",
+      "doc_candidates": [
+        "autogen",
+        "autogen-docs__docs__design__01-programming-model",
+        "autogen-docs__docs__design__02-topics",
+        "autogen-docs__docs__design__03-agent-worker-protocol",
+        "autogen-docs__docs__design__05-services",
+        "autorag"
+      ],
+      "ready": true
+    },
+    {
+      "topic": "分块与召回",
+      "hint": "对比父子分块与固定切分对召回的影响",
+      "hint_en": "Compare the effect of parent-child chunking and fixed-size chunking on retrieval recall.",
+      "doc_candidates": [],
+      "ready": false
+    }
+  ]
+}

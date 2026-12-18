@@ -1,0 +1,51 @@
+# E2 · 唯一新增变量：BM25 + 向量双路召回 + RRF 融合
+# 注意：中文 BM25 依赖应用层 jieba 预分词（坑 #1），否则本组会与 E1 无差异。
+name: e2_hybrid_rrf
+description: 混合检索（BM25 + 向量 + RRF），无重排
+
+corpus:
+  chunk_strategy: parent_child
+  parent_child:
+    parent_size: 1024
+    child_size: 256
+    child_overlap: 32
+
+retrieval:
+  mode: hybrid_rrf
+  dense_top_k: 20
+  bm25_top_k: 20
+  rrf_k: 60
+  candidate_top_k: 20
+
+rerank:
+  enabled: false
+  provider: identity
+  top_n: 20
+
+router:
+  enabled: false
+
+rewrite:
+  enabled: false
+
+context:
+  max_tokens: 3500
+  dedup_parent: true
+  annotate_version_status: false
+
+generation:
+  model: deepseek-chat
+  temperature: 0.0
+  max_tokens: 900
+
+verification:
+  strict_citation_check: true
+  retry_on_invalid_citation: 1
+
+gate:
+  enable_refusal_gate: false
+  rerank_threshold: 0.35
+
+eval:
+  repeats: 3
+  fail_on_regression: true

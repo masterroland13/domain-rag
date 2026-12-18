@@ -1,0 +1,50 @@
+# E1 · 唯一新增变量：父子分块（子 256 检索 / 父 1024 投喂）
+# 相对 E0 只允许 corpus 与 context 变，其余块必须逐字一致。
+name: e1_parent_child
+description: 父子分块 + 父块去重 + Token 预算裁剪
+
+corpus:
+  chunk_strategy: parent_child
+  parent_child:
+    parent_size: 1024
+    child_size: 256
+    child_overlap: 32
+
+retrieval:
+  mode: dense
+  dense_top_k: 5
+  bm25_top_k: 0
+  candidate_top_k: 5
+
+rerank:
+  enabled: false
+  provider: identity
+  top_n: 5
+
+router:
+  enabled: false
+
+rewrite:
+  enabled: false
+
+context:
+  max_tokens: 3500
+  dedup_parent: true
+  annotate_version_status: false
+
+generation:
+  model: deepseek-chat
+  temperature: 0.0
+  max_tokens: 900
+
+verification:
+  strict_citation_check: true
+  retry_on_invalid_citation: 1
+
+gate:
+  enable_refusal_gate: false
+  rerank_threshold: 0.35
+
+eval:
+  repeats: 3
+  fail_on_regression: true

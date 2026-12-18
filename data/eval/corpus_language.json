@@ -1,0 +1,26 @@
+{
+  "by_domain": {
+    "ai": {
+      "docs": 527,
+      "chars": 5442340,
+      "cjk_ratio": 0.0002,
+      "chinese_docs": 2,
+      "mixed_docs": 0
+    },
+    "se": {
+      "docs": 120,
+      "chars": 1698068,
+      "cjk_ratio": 0.0,
+      "chinese_docs": 0,
+      "mixed_docs": 0
+    },
+    "network": {
+      "docs": 60,
+      "chars": 7742343,
+      "cjk_ratio": 0.0,
+      "chinese_docs": 0,
+      "mixed_docs": 0
+    }
+  },
+  "total_cjk_ratio": 0.0001
+}

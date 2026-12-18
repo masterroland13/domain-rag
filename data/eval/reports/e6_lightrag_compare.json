@@ -1,0 +1,89 @@
+{
+  "subset": [
+    "Q-MH-CROSS-MCPSERVER",
+    "Q-MH-CROSS-TELEMETRY"
+  ],
+  "docs": [
+    "autorag",
+    "dify-docs__en__self-host__use-dify__monitor__integrations__integrate-opentelemetry",
+    "dify-docs__en__self-host__use-dify__workspace__tools",
+    "fastapi-docs__docs__en__docs__advanced__opentelemetry"
+  ],
+  "total_docs_chars": 41359,
+  "build_inserted": 0,
+  "build_seconds": 6.5,
+  "e5": {
+    "mean_quote_coverage": 0.5,
+    "mean_latency_s": 27.8815
+  },
+  "e6": {
+    "mean_quote_coverage": 0.75,
+    "mean_latency_s": 0.6675
+  },
+  "items": [
+    {
+      "qid": "Q-MH-CROSS-MCPSERVER",
+      "question": "Compare how 'mcp server' is described in autorag and dify-docs__en__self-host__use-dify__workspace__tools. Do the two descriptions agree, and where do they differ?",
+      "e5": {
+        "quote_coverage": {
+          "coverage": 0.5,
+          "hit": 1.0,
+          "full": 0.0,
+          "hits": [
+            false,
+            true
+          ]
+        },
+        "latency_s": 31.004,
+        "recall_at_10": 0.5,
+        "full_recall": 0.0
+      },
+      "e6": {
+        "quote_coverage": {
+          "coverage": 0.5,
+          "hit": 1.0,
+          "full": 0.0,
+          "hits": [
+            false,
+            true
+          ]
+        },
+        "latency_s": 0.849,
+        "context_chars": 113317
+      },
+      "e6_context_head": "\nKnowledge Graph Data (Entity):\n\n```json\n{\"entity\": \"autograg-lite\", \"type\": \"UNKNOWN\", \"description\": \"Users can use the interactive TUI or MCP server for the `autorag` CLI.\"}\n{\"entity\": \"RerankModel\", \"type\": \"concept\", \"description\": \"Model for content retrieval with higher accuracy<SEP>An external scoring system that calculates the similarity score between the user's question and each candidat"
+    },
+    {
+      "qid": "Q-MH-CROSS-TELEMETRY",
+      "question": "Compare how 'telemetry' is described in fastapi-docs__docs__en__docs__advanced__opentelemetry and dify-docs__en__self-host__use-dify__monitor__integrations__integrate-opentelemetry. Do the two descriptions agree, and where do they differ?",
+      "e5": {
+        "quote_coverage": {
+          "coverage": 0.5,
+          "hit": 1.0,
+          "full": 0.0,
+          "hits": [
+            true,
+            false
+          ]
+        },
+        "latency_s": 24.759,
+        "recall_at_10": 0.5,
+        "full_recall": 0.0
+      },
+      "e6": {
+        "quote_coverage": {
+          "coverage": 1.0,
+          "hit": 1.0,
+          "full": 1.0,
+          "hits": [
+            true,
+            true
+          ]
+        },
+        "latency_s": 0.486,
+        "context_chars": 96974
+      },
+      "e6_context_head": "\nKnowledge Graph Data (Entity):\n\n```json\n{\"entity\": \"OpenTelemetry\", \"type\": \"method\", \"description\": \"Open standard for recording software activities as it runs, consisting of runs that are made up of spans.<SEP>An open-source platform for collecting and exporting telemetry data from applications.<SEP>A set of standards and tools for collecting telemetry and sending it to a monitoring service.\"}\n"
+    }
+  ]
+}
