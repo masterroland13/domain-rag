@@ -28,6 +28,8 @@ ALLOWED_TRANSITIONS: dict[str, set[str]] = {
         "rewrite",
         "context",
     },
+    # E7 相对 E3 只加 retrieval.metadata_boost（E6 是对拍支线，不参与单变量链）
+    "e3_rerank->e7_version_metadata": {"retrieval"},
 }
 
 EXPECTED_NAMES = [
@@ -38,6 +40,7 @@ EXPECTED_NAMES = [
     "e4_query_rewrite",
     "e5_domain_router",
     "e6_graph_lightrag",
+    "e7_version_metadata",
 ]
 
 

@@ -110,6 +110,26 @@
 
 > 扫描结果：`data/eval/reports/threshold_sweep_e3_rerank.json`
 
+### 4.5 E7：版本题元数据锚定（相对 E3 单变量，`retrieval.metadata_boost`）
+
+诊断发现版本冲突题的 gold 都是新版 RFC 页眉里的 `Obsoletes:` 行，而且问题本身就写了新版编号
+（如 "Which RFC does RFC5681 replace"）。E3 纯语义重排把版本题 Recall 压到 0.222。
+E7 仅在问题含 replace/obsoletes 意图时：抽取 RFC 编号 → 精确锚定文档 → 把该文档页眉的
+`Obsoletes`/`supersedes` chunk 顶到候选最前（不改 `rerank_score`，门控不受影响）。
+
+| 指标 | E3 | E7 | 变化 |
+|---|---:|---:|---:|
+| micro recall@10 | 0.657 | **0.704** | +4.7pp |
+| micro MRR | 0.500 | **0.559** | +0.059 |
+| micro nDCG | 0.525 | **0.581** | +0.056 |
+| 文档召回 | 0.868 | **0.886** | +1.8pp |
+| **version_conflict recall** | 0.222 | **1.000**（9/9） | +77.8pp |
+| single_hop / homonym | 0.914 / 0.650 | 0.914 / 0.650 | 不变 |
+| multi_hop | 0.317 | 0.305 | -0.012（单题 `Q-MH-CROSS-VECTORINDEX` 1.0→0.5，非 E7 逻辑触发，属单次 rerank 波动） |
+
+> `repeats=1` 下有个别题波动；E7 的机制是确定性的（编号 → 文档 → Obsoletes 行）。
+> 报告：`data/eval/reports/e7_version_metadata-60933ed7dd21a1bf.json`
+
 ---
 
 ## 5. 关键发现

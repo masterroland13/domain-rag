@@ -46,7 +46,7 @@ uv run uvicorn domain_rag.api.app:app --reload --port 8000
 
 ```text
 configs/
-  experiments/e0..e6.yaml   # 七组实验配置，差异即实验变量
+  experiments/e0..e7.yaml   # 八组实验配置，差异即实验变量
   pricing.yaml              # 模型单价（人民币/1M token），成本账唯一口径
   dict/domain_terms.txt     # jieba 领域专词表（中文 BM25 的前提）
 migrations/001_init_schema.sql
@@ -70,6 +70,7 @@ tests/unit/
 | E4 query_rewrite | 查询改写 + 多查询扩展 | ✅ recall 0.655 / MRR 0.506 |
 | E5 domain_router | 领域路由软加权 + 版本标注 | ✅ recall 0.658 / MRR 0.507 |
 | E6 graph_lightrag | LightRAG mix 对拍 | ✅ 核心多跳子集 n=2：引文覆盖 0.50→0.75（样本小，见 REPORT.md） |
+| E7 version_metadata | 版本题元数据锚定（相对 E3） | ✅ recall 0.657→**0.704** / 版本题 0.222→**1.000** |
 
 相邻组"只许改一个块"由 `tests/unit/test_config.py::test_single_variable_discipline` 强制，
 `uv run python -m domain_rag.cli configs` 可打印每组指纹与变化块。
@@ -88,7 +89,7 @@ tests/unit/
 - [ ] **S4 补量** 同义题 23/40、多跳 41/50（候选不足，见下）
 - [x] **S5** E0/E1 消融（172 条同一评测集）
 - [x] **S6** E2/E3 消融 + 重排 Provider + 阈值扫描（0.35 为最优）
-- [x] **S7** E4/E5 消融（改写 / 领域路由）
+- [x] **S7** E4/E5 消融（改写 / 领域路由）+ E7 版本题元数据锚定（版本 recall 0.222→1.000）
 - [x] **S8** E6 对拍（核心子集 n=2）+ 50 并发压测 + FM-01~07 故障演练
 - [x] **S9** 报告、README 打磨、简历数字回填
 

@@ -190,11 +190,18 @@ def main(
                     if reranker is None:
                         reranker = build_reranker(settings)
 
+                metadata_booster = None
+                if cfg.retrieval.metadata_boost:
+                    from domain_rag.retrieval.metadata import MetadataBooster
+
+                    metadata_booster = MetadataBooster(pool)
+
                 report = await evaluate(
                     cfg,
                     items,
                     retriever,
                     rerank_fn=reranker if cfg.rerank.enabled else None,
+                    metadata_booster=metadata_booster,
                     k=k or DEFAULT_K,
                     min_coverage=min_coverage,
                     repeats=repeats or cfg.eval.repeats,

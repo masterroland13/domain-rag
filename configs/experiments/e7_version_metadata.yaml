@@ -1,0 +1,54 @@
+# E7 · 唯一新增变量：版本/替代题的元数据感知加权（相对 E3）
+# 仅对含 replace/obsoletes 意图的问题生效：抽取 RFC 编号 → 精确锚定文档 →
+# 把该文档页眉里的 Obsoletes 证据 chunk 顶到候选最前；其他问题行为不变。
+name: e7_version_metadata
+description: 在 E3 基础上对版本冲突题做元数据锚定（RFC 编号 + Obsoletes 页眉）
+
+corpus:
+  chunk_strategy: parent_child
+  parent_child:
+    parent_size: 1024
+    child_size: 256
+    child_overlap: 32
+
+retrieval:
+  mode: hybrid_rrf
+  dense_top_k: 20
+  bm25_top_k: 20
+  rrf_k: 60
+  candidate_top_k: 20
+  metadata_boost: true
+
+rerank:
+  enabled: true
+  provider: bge
+  model: BAAI/bge-reranker-v2-m3
+  top_n: 5
+
+router:
+  enabled: false
+
+rewrite:
+  enabled: false
+
+context:
+  max_tokens: 3500
+  dedup_parent: true
+  annotate_version_status: false
+
+generation:
+  model: deepseek-chat
+  temperature: 0.0
+  max_tokens: 900
+
+verification:
+  strict_citation_check: true
+  retry_on_invalid_citation: 1
+
+gate:
+  enable_refusal_gate: true
+  rerank_threshold: 0.35
+
+eval:
+  repeats: 3
+  fail_on_regression: true

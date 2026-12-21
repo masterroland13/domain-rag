@@ -6,7 +6,15 @@ import json
 from pathlib import Path
 
 REPORT_DIR = Path("data/eval/reports")
-ORDER = ["e0_baseline", "e1_parent_child", "e2_hybrid_rrf", "e3_rerank", "e4_query_rewrite", "e5_domain_router"]
+ORDER = [
+    "e0_baseline",
+    "e1_parent_child",
+    "e2_hybrid_rrf",
+    "e3_rerank",
+    "e4_query_rewrite",
+    "e5_domain_router",
+    "e7_version_metadata",
+]
 
 sections = {}
 for name in ORDER:

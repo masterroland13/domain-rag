@@ -46,6 +46,7 @@ class Retriever(Protocol):
 
 # 与 pipeline.RerankFn 同形状：返回按重排分数降序排好的 chunks（带 rerank_score）
 RerankFn = Callable[[str, list[RetrievedChunk], int], Awaitable[list[RetrievedChunk]]]
+MetadataBoosterFn = Callable[[str, list[RetrievedChunk]], Awaitable[list[RetrievedChunk]]]
 
 
 # ---------------------------------------------------------------- 语料快照
@@ -115,6 +116,7 @@ async def eval_one(
     pool_k: int | None = None,
     gate_enabled: bool = False,
     gate_threshold: float = 0.0,
+    metadata_booster: MetadataBoosterFn | None = None,
 ) -> ItemOutcome:
     if not item.question.strip():
         return ItemOutcome(
@@ -158,6 +160,21 @@ async def eval_one(
             )
         scores = [c.rerank_score for c in chunks if c.rerank_score is not None]
         best_rerank = max(scores) if scores else None
+
+    # E7：元数据重排（仅版本/替代类问题）。只调整顺序与补入证据 chunk，
+    # 不改 rerank_score，门控仍只看上面的 best_rerank。
+    if metadata_booster is not None and chunks:
+        try:
+            chunks = await metadata_booster(item.question, chunks)
+        except Exception as exc:  # noqa: BLE001
+            return ItemOutcome(
+                qid=item.qid,
+                category=item.category,
+                answerable=item.answerable,
+                status="ERROR",
+                metrics=None,
+                error=f"metadata_boost {type(exc).__name__}: {exc}",
+            )
 
     # 门控判定：阈值只打在重排分数上（坑 #3）；无重排时门控不成立
     if gate_enabled and rerank_fn is not None:
@@ -212,6 +229,7 @@ async def evaluate(
     retriever: Retriever,
     *,
     rerank_fn: RerankFn | None = None,
+    metadata_booster: MetadataBoosterFn | None = None,
     k: int = DEFAULT_K,
     min_coverage: float = DEFAULT_MIN_COVERAGE,
     repeats: int = 1,
@@ -256,6 +274,7 @@ async def evaluate(
                         pool_k=pool_k,
                         gate_enabled=gate_enabled,
                         gate_threshold=gate_threshold,
+                        metadata_booster=metadata_booster,
                     ),
                     timeout=item_timeout_s,
                 )
@@ -288,6 +307,7 @@ async def evaluate(
         "context_depth": ctx_k,
         "chunk_strategy": config.corpus.chunk_strategy,
         "retrieval_mode": config.retrieval.mode,
+        "metadata_boost": bool(config.retrieval.metadata_boost),
         "rewrite": {
             "enabled": config.rewrite.enabled,
             "max_queries": config.rewrite.max_queries,

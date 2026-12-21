@@ -78,6 +78,8 @@ class RetrievalCfg(BaseModel):
     bm25_top_k: int = 0
     rrf_k: int = 60
     candidate_top_k: int = 5
+    # E7：版本/替代类问题的元数据感知加权（仅对含 replace/obsoletes 的问题生效）
+    metadata_boost: bool = False
 
     @model_validator(mode="after")
     def _check(self) -> RetrievalCfg:
@@ -196,6 +198,10 @@ class PipelineConfig(BaseModel):
         data = self.model_dump(mode="json")
         for key in ("name", "description", "eval"):
             data.pop(key, None)
+        # 新加的开关默认关闭时从指纹剔除，保证既有配置指纹不变（历史报告仍可对比）
+        retrieval = data.get("retrieval")
+        if isinstance(retrieval, dict) and retrieval.get("metadata_boost") is False:
+            retrieval.pop("metadata_boost", None)
         return data
 
     def fingerprint(self) -> str:

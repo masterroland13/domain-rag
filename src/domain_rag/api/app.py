@@ -127,6 +127,16 @@ async def query(req: QueryRequest) -> QueryResponse:
         base = build_retriever(cfg, pool, embedder)
         retrieve = apply_retrieval_wrappers(cfg, base, settings)
         rerank_fn = build_reranker(settings) if cfg.rerank.enabled else None
+        if cfg.retrieval.metadata_boost and rerank_fn is not None:
+            from domain_rag.retrieval.metadata import MetadataBooster
+
+            booster = MetadataBooster(pool)
+            base_rerank = rerank_fn
+
+            async def rerank_fn(question, chunks, top_n):  # type: ignore[misc]
+                ranked = await base_rerank(question, chunks, top_n)
+                return await booster(question, ranked)
+
         pipeline = RagPipeline(cfg, retrieve=retrieve, chat=chat, rerank=rerank_fn)
         return await pipeline.answer(req.question)
 
