@@ -38,7 +38,7 @@ copy .env.example .env           # 填写 DATABASE_URL、SILICONFLOW_API_KEY 等
 
 uv run python -m domain_rag.cli initdb     # 建表（幂等，自动应用 migrations/）
 uv run python -m domain_rag.cli healthz    # 探活：表 / 索引 / pgvector
-uv run pytest                              # 160 条测试
+uv run pytest                              # 161 条测试
 
 uv run uvicorn domain_rag.api.app:app --port 8000
 ```
